@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI-Ready Data Platform Brief · Friday 27 November 2026</title>
+<title>The AI-Ready Data Platform Brief · Monday 30 November 2026</title>
 <meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The AI-Ready Data Platform Brief">
@@ -32,7 +32,7 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
 <div class="band band-top">
   <div class="inner">
     <div class="masthead">The AI-Ready Data Platform Brief</div>
-    <div class="day-date">Friday · 27 November 2026</div>
+    <div class="day-date">Monday · 30 November 2026</div>
     <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
     <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
     <a class="archive-link" href="archive/">Browse the last 30 days in the archive &rarr;</a>
@@ -44,9 +44,9 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     
   <section class="quote">
     <h2 class="heading">On leading</h2>
-    <blockquote>The first responsibility of a leader is to define reality. The last is to say thank you.</blockquote>
-    <div class="attribution">Max De Pree · Leadership Is an Art</div>
-    <p class="quote-prompt">State the actual situation to your team without softening the numbers.</p>
+    <blockquote>The best product teams are missionaries, not mercenaries.</blockquote>
+    <div class="attribution">Marty Cagan · Inspired</div>
+    <p class="quote-prompt">Tell your team the problem and the why before you tell them the solution.</p>
   </section>
     
   <section class="news">
@@ -55,28 +55,19 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://mongodb.com/company/blog/news/mongodb-acquires-firebolt" target="_blank" rel="noopener">MongoDB buys Firebolt to put analytics beside operational data</a></div>
-        <p class="item-line">MongoDB announced on 17 November that it has acquired Firebolt, the Israeli low-latency analytics engine that had raised about $270 million. The plan is to run Firebolt alongside MongoDB&#39;s operational database and keep the two in sync automatically, so serving analytics to applications and agents no longer needs a separate pipeline. Price was not disclosed, reported as well below Firebolt&#39;s earlier $1.4 billion valuation, and the integration is still months from customers. <span class="item-meta">MongoDB blog, with the SEC 8-K filing · 2026-11-17</span></p>
+        <div class="item-title"><a href="https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/" target="_blank" rel="noopener">AWS Marketplace opens a category for buying commercial data</a></div>
+        <p class="item-line">AWS has added data as a service as a new AWS Marketplace product category, billed through the buyer&#39;s existing AWS account with no new vendor onboarding, delivered through the provider&#39;s own APIs, portals, S3 buckets or managed feeds, and reachable by agents over MCP, with Uber AI Solutions (street imagery, dashcam video and audio), IMDb and Vaisala Xweather among the first providers. <span class="item-meta">AWS Marketplace blog, with Constellation Research and Fortune coverage · 2026-11-19</span></p>
         
-        <p class="item-sowhat">Any shortlist that includes Firebolt for high-concurrency serving now carries vendor risk and an owner with different priorities. Operational databases are also absorbing analytics engines, so the case for copying application data into the lakehouse just to serve agents needs restating with numbers.</p>
+        <p class="item-sowhat">Commercial data now buys like software on the cloud bill, which shortens procurement for third-party data but also lets it arrive without the onboarding checks a data platform normally runs. Whoever owns external data supply needs a rule for how a marketplace-bought feed gets a named owner, a contract and lineage before an agent starts consuming it.</p>
       </div>
     </li>
     <li>
       <span class="numeral">02</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai" target="_blank" rel="noopener">LanceDB raises $57.5M for a multimodal lakehouse</a></div>
-        <p class="item-line">LanceDB closed a $57.5 million Series B on 17 November, led by Bessemer and Innovation Endeavors, which brings its total funding to $98.5 million. It builds a multimodal lakehouse on its open-source Lance format for images, video and other AI training data. Revenue has reportedly grown more than tenfold since its June 2025 Series A, and Runway is a named customer. <span class="item-meta">Bessemer Venture Partners announcement · 2026-11-17</span></p>
+        <div class="item-title"><a href="https://docs.cloud.google.com/looker/docs/release-notes" target="_blank" rel="noopener">Looker retires standalone Spectacles today, folding it into CI</a></div>
+        <p class="item-line">Google&#39;s Looker release notes say the legacy standalone Spectacles service is discontinued from 30 November 2026, with its LookML validators carried on inside Looker&#39;s built-in Continuous Integration, which manages test suites, runs and admin configuration from the Looker UI; the notes do not describe a migration path for teams calling the standalone CLI. <span class="item-meta">Looker release notes, Google Cloud · 2026-11-30</span></p>
         
-        <p class="item-sowhat">Lance now has the funding to compete with Iceberg and Delta for multimodal data. The table-format decision for document, image and video data deserves its own look rather than a default to whatever the tabular estate uses.</p>
-      </div>
-    </li>
-    <li>
-      <span class="numeral">03</span>
-      <div class="item-body">
-        <div class="item-title"><a href="https://databento.com/blog/series-c" target="_blank" rel="noopener">Market data vendor Databento reaches a $1.1B valuation</a></div>
-        <p class="item-line">Databento raised a $100 million Series C at a $1.1 billion valuation, led by Fifth Down Capital with Fitch Ventures joining as a strategic investor. The round came four months after a $97 million Series B. The company says revenue has more than doubled since then while it stayed profitable, with 39 staff. The money goes to more exchange coverage, faster delivery and larger institutional customers. <span class="item-meta">Databento blog · 2026-11-13</span></p>
-        
-        <p class="item-sowhat">API-first, usage-priced market data is pulling serious money as a challenger to terminal-style licensing. When a market-data contract comes up for renewal, a consumption-priced feed delivered straight into the platform is now a credible option to price against.</p>
+        <p class="item-sowhat">Semantic-model testing is moving inside the BI vendor, so model checks live where the model lives rather than in an independent CI tool. Teams treating the semantic layer as the shared contract for dashboards and agents should confirm their tests still gate deployment, and weigh vendor-owned CI against portability.</p>
       </div>
     </li></ol>
   </section>
@@ -87,36 +78,27 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" target="_blank" rel="noopener">Databricks checks embedding inputs for sensitive data</a></div>
-        <p class="item-line">A Beta dated 18 November extends Unity Gateway service policies to single and batch embedding requests, so sensitive data or unsafe content can be caught before the model runs. The scope is narrow: only the input is checked, nothing evaluates the resulting vectors, and a denial rejects the whole request with an HTTP 400. <span class="item-meta">Databricks Unity Gateway release notes · 2026-11-18</span></p>
+        <div class="item-title"><a href="https://www.technologyreview.com/2026/08/12/1141032/scaling-ai-agents-with-trustworthy-data/" target="_blank" rel="noopener">Data laggards say legacy systems cap how far agents scale</a></div>
+        <p class="item-line">A survey of 300 data and technology executives found that two-thirds of data laggards say legacy data systems limit how far AI agents can scale (66%) and stop agents making decisions at speed (68%), and across all respondents the most important initiative for scaling agents was improving their access to structured and unstructured data. <span class="item-meta">MIT Technology Review Insights, sponsored by Google Cloud · 2026-08-12</span></p>
         
-        <p class="item-sowhat">This puts a governance check at the point where text becomes vectors, which is where PII usually escapes into a vector index unseen. A RAG roadmap can now plan on a gateway-level policy at ingestion, but bad batch requests are blocked rather than masked, so indexing pipelines need to handle failures.</p>
+        <p class="item-sowhat">The constraint it names is governed access to data, not the model, which supports sequencing a foundation-phase roadmap around access paths and coverage before agent features. It also suggests a scorecard line worth tracking: the share of the estate an agent can reach under governance.</p>
       </div>
     </li>
     <li>
       <span class="numeral">02</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://www.unite.ai/?p=521123" target="_blank" rel="noopener">SnapLogic ships a governed registry of MCP servers</a></div>
-        <p class="item-line">SnapLogic&#39;s Discovery Hub, launched on 17 November, gives teams one catalog for finding and reusing MCP servers and tools. Together with access policies and usage monitoring, SnapLogic calls it the environment&#39;s MCP gateway. Only SnapLogic-native servers are generally available, and third-party MCP discovery and agent observability are still on the roadmap. <span class="item-meta">Unite.AI, on SnapLogic&#39;s Discovery Hub launch · 2026-11-17</span></p>
+        <div class="item-title"><a href="https://devblogs.microsoft.com/cosmosdb/?p=13257" target="_blank" rel="noopener">Cosmos DB now generates embeddings with Microsoft&#39;s own model</a></div>
+        <p class="item-line">Announced in preview at Ignite on 17 November, embedding generation in Azure Cosmos DB uses Microsoft Embedding 1, a multimodal model built by the Cosmos DB team and Microsoft Research, and is switched on at the account level with inference provisioned for you, so semantic search and RAG need no separate model deployment. <span class="item-meta">Azure Cosmos DB developer blog, with Azure Updates entry AZ578049 · 2026-11-17</span></p>
         
-        <p class="item-sowhat">Integration platforms are now competing to be where agent-facing data interfaces are registered and governed. Deciding who owns the catalog of MCP surfaces (data platform, integration layer or agent platform) belongs on this quarter&#39;s roadmap before three teams each build one.</p>
-      </div>
-    </li>
-    <li>
-      <span class="numeral">03</span>
-      <div class="item-body">
-        <div class="item-title"><a href="https://arxiv.org/pdf/2610.33946" target="_blank" rel="noopener">Query logs as the missing documentation for text-to-SQL</a></div>
-        <p class="item-line">A preprint by Akgül, Kapahi and Muppidi argues that enterprise text-to-SQL fails mostly because schemas are undocumented, with cryptic names and implicit relationships. It builds a knowledge graph offline from historical query logs: which tables are queried together, how they join, and which columns map to business concepts. The authors also note that many enterprise questions have several valid SQL answers, so scoring against one gold query understates accuracy. <span class="item-meta">arXiv preprint, University of Southern California and Amazon authors · 2026-10-24</span></p>
-        
-        <p class="item-sowhat">Query history is an AI-readiness asset the platform already owns, and it can draft context for agents where catalogs are empty. Retention and access to query logs belong in the agent-context plan, and evaluation suites should accept several valid answers before a vendor&#39;s accuracy number is believed.</p>
+        <p class="item-sowhat">Embedding is moving into the operational database, so vectors can be produced where data is written rather than in a pipeline the data platform governs. Retrieval plans should record which store produced each embedding and with which model version, or two indexes over the same documents will quietly disagree.</p>
       </div>
     </li></ol>
     
     <div class="learn">
-      <div class="learn-tag">course · DeepLearning.AI short course with Snowflake, taught by Anupam Datta and Josh Reini</div>
-      <div class="learn-title"><a href="https://deeplearning.ai/short-courses/building-and-evaluating-data-agents" target="_blank" rel="noopener">Building and Evaluating Data Agents</a></div>
-      <p class="learn-eli5">A data agent takes a question in plain words, decides where to look, runs queries or searches, and writes an answer. It can go wrong at any of those steps: it can pick the wrong table, fetch context that does not answer the question, skip a step in its own plan, or state something the data does not support. Evaluating it properly means checking each step, not only whether the final answer looked right, so a failure can be traced to where it started. This roughly two-hour intermediate course builds an agent and then evaluates it, in eight video lessons with code.</p>
-      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> Step-level evaluation is what turns an agent pilot into something a platform team can support. A data-agent launch should be gated on an evaluation suite that scores retrieval relevance and groundedness as well as answer correctness, owned by the platform team alongside the semantic model it relies on.</p>
+      <div class="learn-tag">blog · Equal Experts blog, Thorben Louw · 2025-10-16</div>
+      <div class="learn-title"><a href="https://www.equalexperts.com/blog/data-ai/what-we-talk-about-when-we-talk-about-data-products/" target="_blank" rel="noopener">What we really mean by &#39;data products&#39;</a></div>
+      <p class="learn-eli5">A data product is a set of data that someone owns and runs like a product: it has named users, a promise about what it holds and how fresh it is, and a person who answers for it. This post splits the work across three kinds of team. A platform team builds the shared tools and the &#39;paved road&#39; everyone uses. A source team does the hard, repetitive job of pulling data out of operational systems and turns it into &#39;source data products&#39; that others build on. Product teams then build the data products that answer business questions on top of those.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> It is a concrete answer to where modelling and integration authority sit: ingestion as a product team of its own, separate from both the platform team and the consuming domains. A platform in its foundation phase can use the split to argue for a dedicated ingestion team rather than loading source onboarding onto the platform team, and to hold that team to time-to-onboard.</p>
     </div>
   </section>
     <div class="site-foot">
