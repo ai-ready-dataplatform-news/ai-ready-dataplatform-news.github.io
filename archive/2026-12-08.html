@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI-Ready Data Platform Brief · Tuesday 8 December 2026</title>
+<meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The AI-Ready Data Platform Brief">
+<meta property="og:title" content="The AI-Ready Data Platform Brief · Tuesday 8 December 2026">
+<meta property="og:description" content="A daily brief on data products, the platforms beneath them, and the shift from analytical-ready to AI-ready data.">
+<meta property="og:url" content="https://ai-ready-dataplatform-news.github.io/archive/2026-12-08.html">
+<meta property="og:image" content="https://ai-ready-dataplatform-news.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AI-Ready Data Platform Brief, curated by Rathna Muthumanickam">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-ready-dataplatform-news.github.io/archive/2026-12-08.html">
+<link rel="stylesheet" href="../assets/brief.css">
+<script data-goatcounter="https://aireadydata-dailybrief.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+function countArticle(e) {
+  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.href, title: a.textContent, event: true });
+}
+document.addEventListener('click', countArticle);
+document.addEventListener('auxclick', function (e) { if (e.button === 1) countArticle(e); });
+</script>
+</head>
+<body>
+<div class="band band-top">
+  <div class="inner">
+    <div class="masthead"><a href="../">The AI-Ready Data Platform Brief</a></div>
+    <div class="day-date">Tuesday · 8 December 2026</div>
+    <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
+    <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
+    <div class="top-nav">
+      <a class="archive-link" href="../">&larr; Today</a>
+      <a class="archive-link" href="../archive/">Browse the last 30 days in the archive &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="inner">
+    
+  <section class="quote">
+    <h2 class="heading">On leading</h2>
+    <blockquote>Great vision without great people is irrelevant.</blockquote>
+    <div class="attribution">Jim Collins · Good to Great</div>
+    <p class="quote-prompt">Check whether your boldest roadmap bet has the right person on it, not just the available one.</p>
+  </section>
+    
+  <section class="news">
+    <h2 class="heading">AI news for Data Products and Data Platforms</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026" target="_blank" rel="noopener">Bank of England&#39;s AI consortium: deploy no faster than you can test</a></div>
+        <p class="item-line">The Bank of England and the FCA published the AI Consortium&#39;s 2026 report on 3 December, recommending that firms test and monitor every component around a model rather than the model alone, roll out agentic AI only as fast as they can demonstrate testing and controls, and noting that 94% of surveyed firms reach models through managed service platforms; the findings are members&#39; views, not Bank or FCA policy. <span class="item-meta">Bank of England, with Regulation Tomorrow and Results Sense coverage · 2026-12-03</span></p>
+        
+        <p class="item-sowhat">For a UK financial-services platform, the unit of assurance is becoming the whole serving path, data feeds and tool access included. The roadmap question is whether lineage and quality evidence for agent-facing datasets can be produced on demand before agentic access widens.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills" target="_blank" rel="noopener">Databricks lets data providers sell agent skills alongside data</a></div>
+        <p class="item-line">Databricks&#39; November release notes list sharing Unity Catalog agent skills through OpenSharing and Databricks Marketplace as generally available from 24 November, after a beta from 16 November, so providers can attach skills to shares and listings as documentation for a buyer&#39;s agent, with changes reaching recipients automatically; the how-to documentation still labels OpenSharing skill sharing as beta, and using skills requires the Enhanced Unity AI Gateway preview. <span class="item-meta">Databricks blog, dated via the November 2026 release notes · 2026-11-24</span></p>
+        
+        <p class="item-sowhat">A data product listing can now ship with the instructions an agent needs to use it, not just the tables. Teams packaging data for external partners have a packaging decision to make: whether the skill, and the semantics in it, become part of the product contract they version and support.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">03</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.aws.amazon.com/glue/latest/dg/catalog-lineage-what-is.html" target="_blank" rel="noopener">AWS Glue now records column-level lineage by default</a></div>
+        <p class="item-line">AWS announced at re:Invent that the Glue Data Catalog records lineage as OpenLineage events, on by default for jobs on SageMaker AI and supported EMR and Glue versions (Glue 6.1 or later for notebooks and interactive sessions), including which input columns each output column derives from; Classmethod&#39;s test captured column-level lineage on Glue 6.1 with no setup, though Collibra&#39;s documentation notes the OpenLineage plugin cannot extract lineage from Glue DynamicFrame jobs. <span class="item-meta">AWS Glue documentation, dated via Classmethod&#39;s 30 November write-up · 2026-11-30</span></p>
+        
+        <p class="item-sowhat">Lineage is turning from a catalog purchase into a default of the compute engine, in an open format. That changes the buy-versus-build case for lineage tooling: the question is less who captures it and more which catalog becomes the system of record when every engine emits OpenLineage.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">04</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://zilliz.com/news/vector-lakebase-general-availability-zilliz-cloud" target="_blank" rel="noopener">Zilliz makes lake-native vector search generally available</a></div>
+        <p class="item-line">Zilliz made Vector Lakebase generally available on 1 December across AWS, Google Cloud and Azure, keeping source records in the customer&#39;s bucket as the source of truth while it builds and manages search indexes, billing on-demand lake search only while a query runs, and adding partition-key multitenancy and cross-region clusters with an uptime SLA of up to 99.99%. <span class="item-meta">Zilliz press release and product blog · 2026-12-01</span></p>
+        
+        <p class="item-sowhat">Retrieval no longer has to mean copying governed data into a separate always-on vector store. A platform planning retrieval for agents can weigh pay-per-search indexing over the lake against a standing vector database, with the governance advantage that the gold layer stays the only copy.</p>
+      </div>
+    </li></ol>
+  </section>
+    
+  <section class="readiness">
+    <h2 class="heading">AI-ready vs analytical-ready data</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.accenture.com/gb-en/insights/ai-data/ai-ready-data" target="_blank" rel="noopener">Accenture finds 7% of large firms lead on AI-ready data</a></div>
+        <p class="item-line">Accenture&#39;s report on AI-ready data, published 19 November and based on 2,000 large organisations, places 14% at Starting, 40% Experimenting, 39% Advanced and 7% Reinvention Ready; over 80% of executives say data has led them to delay, limit or change AI initiatives, and three in four Reinvention Ready firms report measurable value from AI-ready data against one in four of the rest. The figures are Accenture&#39;s own and have not been independently reviewed. <span class="item-meta">Accenture research report, November 2026 · 2026-11-19</span></p>
+        
+        <p class="item-sowhat">A foundation-phase platform gets an external yardstick that is not adoption: readiness measured in stages, with value reported only at the top. It supports the case for judging the platform on governed coverage and reuse first, and for naming which stage the gold layer is meant to reach this year.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.snowflake.com/en/user-guide/views-semantic/autopilot" target="_blank" rel="noopener">Snowflake builds semantic views straight from BI catalog connectors</a></div>
+        <p class="item-line">Snowflake added a preview on 1 December, for Azure deployments, that lets Semantic View Autopilot import Power BI semantic models and Tableau published data sources directly from Horizon Catalog connectors; the documentation says models need lineage to Snowflake to import, and that Tableau parameters, table calculations, filters and aliases do not carry over. <span class="item-meta">Snowflake documentation, dated via the 1 December release note · 2026-12-01</span></p>
+        
+        <p class="item-sowhat">Metric definitions that live in the BI tool can be lifted into the warehouse for agents to use, but only partially. Before treating this as the bridge between dashboard and agent answers, a platform team has to list what the import drops, because that gap is exactly where the two answers will diverge.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">03</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://itbrief.co.uk/story/google-brings-multimodal-bigquery-analytics-into-ga" target="_blank" rel="noopener">BigQuery makes files a native column type, now GA</a></div>
+        <p class="item-line">Google moved BigQuery&#39;s ObjectRef and multimodal analytics to general availability, reported on 5 November, so images, video, audio and documents sit as native ObjectRef columns beside structured data and can be analysed in SQL; Google&#39;s blog says it is available across all BigQuery editions and on-demand pricing, after a preview that began in June 2025. <span class="item-meta">IT Brief UK, with the Google Cloud blog · 2026-11-05</span></p>
+        
+        <p class="item-sowhat">Unstructured data becomes a governed column rather than a side pipeline, which brings it under the same catalog, access policy and lineage as the tables. The planning decision is whether documents tied to a governed dataset should be onboarded through the same process, and counted in the same governed-coverage metric.</p>
+      </div>
+    </li></ol>
+    
+    <div class="learn">
+      <div class="learn-tag">case study · BlaBlaCar Tech, on Medium</div>
+      <div class="learn-title"><a href="https://medium.com/blablacar/11-lessons-learned-managing-a-platform-team-within-a-data-mesh-0b191b7652ce" target="_blank" rel="noopener">11 lessons learned managing a Data Platform team within a data mesh</a></div>
+      <p class="learn-eli5">BlaBlaCar split its data team so that each business area owned its own data, and one central platform team built the shared tools everyone used. That central team stopped acting like a service desk and started acting like a small company whose customers were the other data teams. It had to decide what to standardise for everyone and what to leave to each team, and it learned that tools nobody adopts are wasted however good they are.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> It is a worked example of where modelling authority sits once domains own their data: the platform team owns paved roads and standards, the domains own the models. A platform PM can borrow its split to decide which parts of onboarding the central team keeps and which it hands to domains with named owners.</p>
+    </div>
+  </section>
+    <div class="site-foot">
+      <a href="../">Today</a> · <a href="../archive/">Archive</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
