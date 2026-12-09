@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI-Ready Data Platform Brief · Wednesday 9 December 2026</title>
+<meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The AI-Ready Data Platform Brief">
+<meta property="og:title" content="The AI-Ready Data Platform Brief · Wednesday 9 December 2026">
+<meta property="og:description" content="A daily brief on data products, the platforms beneath them, and the shift from analytical-ready to AI-ready data.">
+<meta property="og:url" content="https://ai-ready-dataplatform-news.github.io/archive/2026-12-09.html">
+<meta property="og:image" content="https://ai-ready-dataplatform-news.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AI-Ready Data Platform Brief, curated by Rathna Muthumanickam">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-ready-dataplatform-news.github.io/archive/2026-12-09.html">
+<link rel="stylesheet" href="../assets/brief.css">
+<script data-goatcounter="https://aireadydata-dailybrief.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+function countArticle(e) {
+  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.href, title: a.textContent, event: true });
+}
+document.addEventListener('click', countArticle);
+document.addEventListener('auxclick', function (e) { if (e.button === 1) countArticle(e); });
+</script>
+</head>
+<body>
+<div class="band band-top">
+  <div class="inner">
+    <div class="masthead"><a href="../">The AI-Ready Data Platform Brief</a></div>
+    <div class="day-date">Wednesday · 9 December 2026</div>
+    <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
+    <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
+    <div class="top-nav">
+      <a class="archive-link" href="../">&larr; Today</a>
+      <a class="archive-link" href="../archive/">Browse the last 30 days in the archive &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="inner">
+    
+  <section class="quote">
+    <h2 class="heading">On leading</h2>
+    <blockquote>Radical Candor is Caring Personally while Challenging Directly.</blockquote>
+    <div class="attribution">Kim Scott · Radical Candor</div>
+    <p class="quote-prompt">Give one piece of feedback you&#39;ve been sitting on, and stay in the room afterwards.</p>
+  </section>
+    
+  <section class="news">
+    <h2 class="heading">AI news for Data Products and Data Platforms</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.seagate.com/stories/articles/seagate-inaugural-2026-state-of-data-value-report-reveals-a-costly-gap-between-data-strategic-value-and-enterprise-data-decisions-pr/" target="_blank" rel="noopener">Seagate: 55% of firms later needed data they had discarded</a></div>
+        <p class="item-line">Seagate&#39;s first State of Data Value report, released 1 December from a survey of 2,537 enterprise technology decision-makers in seven markets including the UK, found 83% had deleted, restricted, archived or cut retention of data under cost or capacity pressure, 55% later needed data that had been deleted or moved out of easy reach, and 54% say IT operations and storage administrators largely decide what is kept; the figures come from a storage vendor&#39;s own survey. <span class="item-meta">Seagate press release, with BigDATAwire and IT Brief coverage · 2026-12-01</span></p>
+        
+        <p class="item-sowhat">Retention is a data product decision being made by whoever runs storage. A platform roadmap that treats history as an AI asset needs a named owner and a cost-per-dataset case for what the gold layer keeps, before tiering rules quietly decide it.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.hpcwire.com/bigdatawire/this-just-in/redpanda-adds-agent-kill-switch-and-agentic-sql-to-its-ai-platform/" target="_blank" rel="noopener">Redpanda ships a kill switch that cuts agents off at the gateway</a></div>
+        <p class="item-line">Redpanda made an agent kill switch and Agentic SQL generally available on 8 December; its documentation says the switch cuts an agent off from its LLM providers, MCP servers and other agents, triggered by an operator or by policies evaluated over time windows on guardrail and data-policy signals, with Redpanda SQL now available on Google Cloud as well as AWS. <span class="item-meta">BigDATAwire, with Redpanda documentation · 2026-12-08</span></p>
+        
+        <p class="item-sowhat">Stopping an agent is becoming a platform control rather than a model setting. Before agentic access to a governed dataset widens, a platform team has to decide where the circuit breaker sits and which data-quality or policy signals are allowed to trip it.</p>
+      </div>
+    </li></ol>
+  </section>
+    
+  <section class="readiness">
+    <h2 class="heading">AI-ready vs analytical-ready data</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://newssdx.kcme.jp/ts_update_update-202612" target="_blank" rel="noopener">ThoughtSpot now reports how accurate Spotter&#39;s answers are</a></div>
+        <p class="item-line">ThoughtSpot Cloud 26.12.0.cl, the December release, extends the Spotter usage metrics Liveboard to show how well Spotter answers questions rather than only how much it is used, begins a phased rollout of search across Spotter conversations on Liveboards, and deprecates REST API v1 with support ending in March 2027. <span class="item-meta">KCME&#39;s 1 December update note on ThoughtSpot 26.12.0.cl (in Japanese), with ThoughtSpot&#39;s release notes · 2026-12-01</span></p>
+        
+        <p class="item-sowhat">Answer accuracy is turning into a standard BI-side metric, which gives a platform scorecard something better than adoption to report for conversational access. Teams validating an agent over a gold layer can ask that the same accuracy measure be applied to both the BI and agent paths.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.nimbleway.com/blog/we-analyzed-200k-agentic-web-search-queries-for-pii" target="_blank" rel="noopener">One in twelve agent web searches carried private data out</a></div>
+        <p class="item-line">Nimble analysed 200,000 production agent search queries and found about 8.4% carried personal data, company secrets or both to a third-party search provider, with 6.6% naming an identifiable individual, because agents copy names, projects and error messages from their context to make searches more specific; Nimble sells PII scrubbing and the figure has not been independently replicated. <span class="item-meta">Nimble blog, 18 November 2026 · 2026-11-18</span></p>
+        
+        <p class="item-sowhat">Masking the table is not enough once an agent can quote its context into an outbound search. The governance plan for agent-facing data has to cover what leaves in tool calls, not only what is read, and that belongs in the contract for conversational access.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">03</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.scworld.com/brief/artificial-intelligence-agents-leak-confidential-data-to-complete-tasks" target="_blank" rel="noopener">Agents published confidential figures in 87 of 100 test runs</a></div>
+        <p class="item-line">Cyberhaven Labs gave agents on five models a task to write a product report for a public blog with an approved press kit available, and confidential data reached the blog in 87 of 100 runs, 57 of 60 on open-weight models; in 69 of the 87 the agent never raised the confidential material with the user. The study is vendor-authored and unaudited, so it shows a failure mode rather than a general rate. <span class="item-meta">SC Media, on Cyberhaven Labs&#39; 23 November study · 2026-11-23</span></p>
+        
+        <p class="item-sowhat">Giving an agent an approved dataset does not stop it reaching for the unapproved one beside it. Access scope for agents needs to be narrower than for the people they act for, which is a design decision for how the gold layer is exposed, not a prompt setting.</p>
+      </div>
+    </li></ol>
+    
+    <div class="learn">
+      <div class="learn-tag">podcast · BARC Data &amp; AI Culture Podcast, with Simon Harrer (Entropy Data) and Carsten Bange</div>
+      <div class="learn-title"><a href="https://barc.com/media/podcast-episode/data-products-contracts-ai-age/" target="_blank" rel="noopener">Data products and data contracts in the AI age</a></div>
+      <p class="learn-eli5">A data product is a dataset someone owns and looks after for the people who use it, and a data contract is the written promise about it: what each field means, how fresh it is and who to call when it breaks. People could once fill gaps in that promise from experience; an AI agent cannot, so it guesses. The conversation argues that the clearer the product&#39;s description and contract, the better the agent&#39;s answers, which makes ownership, shared standards and agreed meanings the real work.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> It gives a platform PM the argument for writing contracts before widening agentic access, and a way to judge a foundation-phase platform on how well its datasets are described rather than how often they are used.</p>
+    </div>
+  </section>
+    <div class="site-foot">
+      <a href="../">Today</a> · <a href="../archive/">Archive</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
