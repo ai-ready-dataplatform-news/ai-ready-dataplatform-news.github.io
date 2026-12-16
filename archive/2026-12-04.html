@@ -20,7 +20,7 @@
 <script data-goatcounter="https://aireadydata-dailybrief.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 function countArticle(e) {
-  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a');
+  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a, .day-heads a');
   if (!a || !window.goatcounter || !window.goatcounter.count) return;
   window.goatcounter.count({ path: a.href, title: a.textContent, event: true });
 }

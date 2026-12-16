@@ -20,7 +20,7 @@
 <script data-goatcounter="https://aireadydata-dailybrief.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 function countArticle(e) {
-  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a');
+  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a, .day-heads a');
   if (!a || !window.goatcounter || !window.goatcounter.count) return;
   window.goatcounter.count({ path: a.href, title: a.textContent, event: true });
 }
@@ -44,213 +44,539 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     
     <div class="day">
       <div class="day-head">
-        <a class="day-link" href="2026-12-14.html">Monday · 14 December 2026</a>
-        <span class="day-count">4 stories</span>
+        <a class="day-link" href="2026-12-15.html">Tuesday · 15 December 2026</a>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>India&#39;s central bank sets out how finance should adopt AI</li><li>New York&#39;s financial regulator asks how AI agents use data</li><li>Modern Data Company puts agents on top of its data products</li><li>Eon raises $250M to serve backed-up data to agents</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://thenextweb.com/news/shutterstock-ai-data-platform-sample-training-datasets" target="_blank" rel="noopener">Shutterstock opens a sampling catalog of 1.5 billion licensable assets</a></li><li><a href="https://www.cdata.com/blog/connect-ai-policies" target="_blank" rel="noopener">CData checks every agent tool call against policy first</a></li><li><a href="https://docs.snowflake.com/release-notes/2026/other/2026-12-08-cortex-ai-gateway-tools-ga" target="_blank" rel="noopener">Snowflake&#39;s AI gateway now decides which MCP tools agents reach</a></li><li><a href="https://www.snowflake.com/en/blog/engineering/automatic-clustering-key-selection-ga/" target="_blank" rel="noopener">Snowflake now picks clustering keys and skips charging failed attempts</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/iceberg-path-rewriting-for-onelake-shortcuts-generally-available/5464414" target="_blank" rel="noopener">OneLake shortcuts let other engines read Iceberg tables without copies</a></li><li><a href="https://docs.cloud.google.com/lakehouse/docs/release-notes" target="_blank" rel="noopener">Google enforces row, column and masking rules on Iceberg tables</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://services.google.com/fh/files/blogs/inside_edreams_data_mesh.pdf" target="_blank" rel="noopener">Inside eDreams ODIGEO&#39;s data mesh</a></li></ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head">
+        <a class="day-link" href="2026-12-14.html">Monday · 14 December 2026</a>
+        <span class="day-count">10 articles</span>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.business-standard.com/finance/news/rbi-seeks-board-approved-ai-policies-kill-switches-for-autonomous-agents-126121001227_1.html" target="_blank" rel="noopener">India&#39;s central bank sets out how finance should adopt AI</a></li><li><a href="https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI" target="_blank" rel="noopener">New York&#39;s financial regulator asks how AI agents use data</a></li><li><a href="https://techintelpro.com/news/ai/enterprise-ai/the-modern-data-company-introduces-dash-for-dataos" target="_blank" rel="noopener">Modern Data Company puts agents on top of its data products</a></li><li><a href="https://axios.com/2026/12/01/eon-cloud-ai-georgian" target="_blank" rel="noopener">Eon raises $250M to serve backed-up data to agents</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.databricks.com/aws/en/release-notes/product/2026/november.md" target="_blank" rel="noopener">Databricks metric views can now publish as Power BI models</a></li><li><a href="https://docs.snowflake.com/user-guide/views-semantic/callers-rights" target="_blank" rel="noopener">Snowflake semantic views can run with the caller&#39;s own rights</a></li><li><a href="https://www.waterstechnology.com/data-management/7953420/blackrock-builds-ai-platform-to-turn-documents-into-data" target="_blank" rel="noopener">BlackRock aims to push every document through one extraction platform</a></li><li><a href="https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/" target="_blank" rel="noopener">AWS sketches one governed MCP gateway in front of a data lake</a></li><li><a href="https://docs.cloud.google.com/bigquery/docs/ai-index-overview" target="_blank" rel="noopener">BigQuery previews natural-language search without managing embeddings</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://training.dataversity.net/learning-paths/dvdp0-developing-data-products-learning-plan" target="_blank" rel="noopener">DVDP0: Developing Data Products Learning Plan</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-11.html">Friday · 11 December 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>Databricks packages banking context engines with licensed partner data</li><li>OpenAI, Microsoft, Nvidia and Notion pledge portable agent context</li><li>DatologyAI reaches $1B valuation curating enterprise training data</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data" target="_blank" rel="noopener">Databricks packages banking context engines with licensed partner data</a></li><li><a href="https://officechai.com/ai/openai-microsoft-nvidia-notion-call-for-interoperable-context-across-ai-agents/" target="_blank" rel="noopener">OpenAI, Microsoft, Nvidia and Notion pledge portable agent context</a></li><li><a href="https://www.verdict.co.uk/datologyai-reaches-1bn-valuation/" target="_blank" rel="noopener">DatologyAI reaches $1B valuation curating enterprise training data</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.cloud.google.com/bigquery/docs/fpe-concepts" target="_blank" rel="noopener">BigQuery adds format-preserving encryption to SQL</a></li><li><a href="https://docs.snowflake.com/release-notes/2026/other/2026-11-04-mcp-async-agent-tools" target="_blank" rel="noopener">Snowflake&#39;s MCP server lets agent calls run in the background</a></li><li><a href="https://docs.getdbt.com/blog/ai-function-guardrails" target="_blank" rel="noopener">dbt&#39;s case for budgeting AI functions from the first PR</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://aicouncil.com/talks/agents-are-eating-the-semantic-layer" target="_blank" rel="noopener">Agents Are Eating the Semantic Layer</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-10.html">Thursday · 10 December 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">6 articles</span>
       </div>
-      <ul class="day-heads"><li>EU names AWS and Azure its first cloud gatekeepers</li><li>ICO publishes final guidance on automated decision-making</li><li>Omni buys Cotera, an agent platform built on the warehouse</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704" target="_blank" rel="noopener">EU names AWS and Azure its first cloud gatekeepers</a></li><li><a href="https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions" target="_blank" rel="noopener">ICO publishes final guidance on automated decision-making</a></li><li><a href="https://cotera.co/articles/cotera-has-joined-omni" target="_blank" rel="noopener">Omni buys Cotera, an agent platform built on the warehouse</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.omni.co/demos/2026/20261204" target="_blank" rel="noopener">Omni now exports its semantic model in the open OSI format</a></li><li><a href="https://cybernews.com/ai-news/gravitee-agents-security/" target="_blank" rel="noopener">Nine in ten firms have no one accountable for their agents</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://cisr.mit.edu/publication/2025_0401_DataProductMindset_WixomVanderMeulenBeath" target="_blank" rel="noopener">Shifting to a Product Mindset for Data</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-09.html">Wednesday · 9 December 2026</a>
-        <span class="day-count">2 stories</span>
+        <span class="day-count">6 articles</span>
       </div>
-      <ul class="day-heads"><li>Seagate: 55% of firms later needed data they had discarded</li><li>Redpanda ships a kill switch that cuts agents off at the gateway</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.seagate.com/stories/articles/seagate-inaugural-2026-state-of-data-value-report-reveals-a-costly-gap-between-data-strategic-value-and-enterprise-data-decisions-pr/" target="_blank" rel="noopener">Seagate: 55% of firms later needed data they had discarded</a></li><li><a href="https://www.hpcwire.com/bigdatawire/this-just-in/redpanda-adds-agent-kill-switch-and-agentic-sql-to-its-ai-platform/" target="_blank" rel="noopener">Redpanda ships a kill switch that cuts agents off at the gateway</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://newssdx.kcme.jp/ts_update_update-202612" target="_blank" rel="noopener">ThoughtSpot now reports how accurate Spotter&#39;s answers are</a></li><li><a href="https://www.nimbleway.com/blog/we-analyzed-200k-agentic-web-search-queries-for-pii" target="_blank" rel="noopener">One in twelve agent web searches carried private data out</a></li><li><a href="https://www.scworld.com/brief/artificial-intelligence-agents-leak-confidential-data-to-complete-tasks" target="_blank" rel="noopener">Agents published confidential figures in 87 of 100 test runs</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://barc.com/media/podcast-episode/data-products-contracts-ai-age/" target="_blank" rel="noopener">Data products and data contracts in the AI age</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-08.html">Tuesday · 8 December 2026</a>
-        <span class="day-count">4 stories</span>
+        <span class="day-count">8 articles</span>
       </div>
-      <ul class="day-heads"><li>Bank of England&#39;s AI consortium: deploy no faster than you can test</li><li>Databricks lets data providers sell agent skills alongside data</li><li>AWS Glue now records column-level lineage by default</li><li>Zilliz makes lake-native vector search generally available</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026" target="_blank" rel="noopener">Bank of England&#39;s AI consortium: deploy no faster than you can test</a></li><li><a href="https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills" target="_blank" rel="noopener">Databricks lets data providers sell agent skills alongside data</a></li><li><a href="https://docs.aws.amazon.com/glue/latest/dg/catalog-lineage-what-is.html" target="_blank" rel="noopener">AWS Glue now records column-level lineage by default</a></li><li><a href="https://zilliz.com/news/vector-lakebase-general-availability-zilliz-cloud" target="_blank" rel="noopener">Zilliz makes lake-native vector search generally available</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.accenture.com/gb-en/insights/ai-data/ai-ready-data" target="_blank" rel="noopener">Accenture finds 7% of large firms lead on AI-ready data</a></li><li><a href="https://docs.snowflake.com/en/user-guide/views-semantic/autopilot" target="_blank" rel="noopener">Snowflake builds semantic views straight from BI catalog connectors</a></li><li><a href="https://itbrief.co.uk/story/google-brings-multimodal-bigquery-analytics-into-ga" target="_blank" rel="noopener">BigQuery makes files a native column type, now GA</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://medium.com/blablacar/11-lessons-learned-managing-a-platform-team-within-a-data-mesh-0b191b7652ce" target="_blank" rel="noopener">11 lessons learned managing a Data Platform team within a data mesh</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-07.html">Monday · 7 December 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">8 articles</span>
       </div>
-      <ul class="day-heads"><li>Snowflake commits billions to Azure, with two-way Iceberg</li><li>Zeta Global buys Tealium for $525 million upfront</li><li>Aurora PostgreSQL now replicates straight into Iceberg tables</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/" target="_blank" rel="noopener">Snowflake commits billions to Azure, with two-way Iceberg</a></li><li><a href="https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/" target="_blank" rel="noopener">Zeta Global buys Tealium for $525 million upfront</a></li><li><a href="https://dev.classmethod.jp/en/articles/20261203-amazon-aurora-postgresql-s3-tables-preview/" target="_blank" rel="noopener">Aurora PostgreSQL now replicates straight into Iceberg tables</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://cloud.google.com/blog/products/data-analytics/bigquery-measures-ga-unifying-bi-metrics-and-knowledge-graphs" target="_blank" rel="noopener">BigQuery measures put one metric behind dashboards and agents</a></li><li><a href="https://www.thoughtspot.com/press-releases/thoughtspot-deepens-integration-with-claude-to-advance-agentic-analytics-for-the-enterprise" target="_blank" rel="noopener">ThoughtSpot routes Claude&#39;s questions through certified metrics</a></li><li><a href="https://siliconangle.com/2026/10/28/monte-carlo-data-launches-bayes-an-ai-agent-for-autonomously-monitoring-and-fixing-autonomous-agents/" target="_blank" rel="noopener">Monte Carlo&#39;s Bayes watches agents and the data feeding them</a></li><li><a href="https://docs.cloud.google.com/bigquery/docs/analyze-multimodal-data" target="_blank" rel="noopener">BigQuery can now query Google Drive files in place</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-missing-data-link-five-practical-lessons-to-scale-your-data-products" target="_blank" rel="noopener">The missing data link: Five practical lessons to scale your data products</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-04.html">Friday · 4 December 2026</a>
-        <span class="day-count">4 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>AWS rebuilds Athena on DuckDB, in preview</li><li>Snowflake grows 45%, but AI work earns thinner margins</li><li>Experian puts its UK audience data inside Decentriq&#39;s clean room</li><li>AWS gives every AI agent its own IAM identity</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://duckdb.org/2026/12/01/duckdb-scales" target="_blank" rel="noopener">AWS rebuilds Athena on DuckDB, in preview</a></li><li><a href="https://www.businesswire.com/news/home/20261202305340/en/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027" target="_blank" rel="noopener">Snowflake grows 45%, but AI work earns thinner margins</a></li><li><a href="https://itbrief.co.uk/story/experian-decentriq-strike-uk-data-clean-room-deal" target="_blank" rel="noopener">Experian puts its UK audience data inside Decentriq&#39;s clean room</a></li><li><a href="https://aws.amazon.com/iam/agents/" target="_blank" rel="noopener">AWS gives every AI agent its own IAM identity</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://clickhouse.com/blog/aws-reinvent-2026" target="_blank" rel="noopener">ClickHouse reads and writes Amazon S3 Tables, now GA</a></li><li><a href="https://ppc.land/iab-tech-lab-clean-room-rules-allow-unhashed-emails-under-technical-controls/" target="_blank" rel="noopener">A final standard for clean-room-ready conversion data</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://professional.mit.edu/course-catalog/data-leadership-ai-cloud-governance" target="_blank" rel="noopener">Data Leadership: AI, Cloud &amp; Governance</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-03.html">Thursday · 3 December 2026</a>
-        <span class="day-count">2 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>Salesforce feeds CRM purchase signals into ChatGPT ads</li><li>One in five Korean firms has reworked data for AI</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" target="_blank" rel="noopener">Salesforce feeds CRM purchase signals into ChatGPT ads</a></li><li><a href="https://en.sedaily.com/business/2026/12/02/security-and-governance-not-model-quality-drive-ai-results" target="_blank" rel="noopener">One in five Korean firms has reworked data for AI</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://itbrief.co.uk/story/google-cloud-makes-lookml-indexing-generally-available" target="_blank" rel="noopener">Looker&#39;s semantic model is now indexed for Google&#39;s agents</a></li><li><a href="https://martinfowler.com/articles/data-product-platform-nav.html" target="_blank" rel="noopener">A maturity map for data product platforms</a></li><li><a href="https://docs.databricks.com/gcp/en/release-notes/product/2026/november" target="_blank" rel="noopener">Databricks sharing now crosses regulatory cloud boundaries</a></li><li><a href="https://docs.databricks.com/en/release-notes/product/2026/november" target="_blank" rel="noopener">Databricks keeps platform usage history for up to ten years</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.getdbt.com/dbt-summit/sessions/the-semantic-layer-is-dead-long-live-the-semantic-layer" target="_blank" rel="noopener">The semantic layer is dead, long live the semantic layer</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-02.html">Wednesday · 2 December 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">6 articles</span>
       </div>
-      <ul class="day-heads"><li>AWS Context goes live, mapping business definitions for agents</li><li>AWS previews per-user dollar caps on model spend</li><li>Malaysia&#39;s central bank publishes its AI feedback statement</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/" target="_blank" rel="noopener">AWS Context goes live, mapping business definitions for agents</a></li><li><a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates" target="_blank" rel="noopener">AWS previews per-user dollar caps on model spend</a></li><li><a href="https://www.bnm.gov.my/-/fs-aifs26" target="_blank" rel="noopener">Malaysia&#39;s central bank publishes its AI feedback statement</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.hpcwire.com/bigdatawire/2026/12/01/aws-wants-glue-to-be-the-search-layer-across-snowflake-and-databricks/" target="_blank" rel="noopener">AWS Glue imports Snowflake and Databricks metadata for search</a></li><li><a href="https://dev.classmethod.jp/en/articles/snowflake-temporary-role-grants-preview/" target="_blank" rel="noopener">Snowflake role grants can now expire on their own</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.thoughtspot.com/data-chief/ep142/how-grant-thornton-reimagines-core-processes-in-the-ai-era" target="_blank" rel="noopener">How Grant Thornton Reimagines Core Processes in the AI Era</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-12-01.html">Tuesday · 1 December 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>The FCA sets out how it views AI agents acting for customers</li><li>Power BI retires standalone Copilot and widens Microsoft Copilot</li><li>Emerson brings industrial plant data natively into Databricks</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.regulationtomorrow.com/2026/11/new-fca-webpage-our-approach-to-agentic-ai/" target="_blank" rel="noopener">The FCA sets out how it views AI agents acting for customers</a></li><li><a href="https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-november-2026-feature-summary/5414287" target="_blank" rel="noopener">Power BI retires standalone Copilot and widens Microsoft Copilot</a></li><li><a href="https://www.emerson.com/en/corporate/news/2026/emerson-databricks-bring-industrial-and-enterprise-ai-together" target="_blank" rel="noopener">Emerson brings industrial plant data natively into Databricks</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new" target="_blank" rel="noopener">Power BI semantic views define shared metrics in the lakehouse</a></li><li><a href="https://www.tableau.com/2026-3-features" target="_blank" rel="noopener">Tableau Next can now regression-test agent answers in batches</a></li><li><a href="https://www.topquadrant.com/blog/data-product-platforms" target="_blank" rel="noopener">What a &#39;data product&#39; actually means across four platforms</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.getdbt.com/blog/guitar-center-data-pltform-trust-costs" target="_blank" rel="noopener">How Guitar Center rebuilt a data platform after a failed migration</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-30.html">Monday · 30 November 2026</a>
-        <span class="day-count">2 stories</span>
+        <span class="day-count">5 articles</span>
       </div>
-      <ul class="day-heads"><li>AWS Marketplace opens a category for buying commercial data</li><li>Looker retires standalone Spectacles today, folding it into CI</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/" target="_blank" rel="noopener">AWS Marketplace opens a category for buying commercial data</a></li><li><a href="https://docs.cloud.google.com/looker/docs/release-notes" target="_blank" rel="noopener">Looker retires standalone Spectacles today, folding it into CI</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.technologyreview.com/2026/08/12/1141032/scaling-ai-agents-with-trustworthy-data/" target="_blank" rel="noopener">Data laggards say legacy systems cap how far agents scale</a></li><li><a href="https://devblogs.microsoft.com/cosmosdb/?p=13257" target="_blank" rel="noopener">Cosmos DB now generates embeddings with Microsoft&#39;s own model</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.equalexperts.com/blog/data-ai/what-we-talk-about-when-we-talk-about-data-products/" target="_blank" rel="noopener">What we really mean by &#39;data products&#39;</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-27.html">Friday · 27 November 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>MongoDB buys Firebolt to put analytics beside operational data</li><li>LanceDB raises $57.5M for a multimodal lakehouse</li><li>Market data vendor Databento reaches a $1.1B valuation</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://mongodb.com/company/blog/news/mongodb-acquires-firebolt" target="_blank" rel="noopener">MongoDB buys Firebolt to put analytics beside operational data</a></li><li><a href="https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai" target="_blank" rel="noopener">LanceDB raises $57.5M for a multimodal lakehouse</a></li><li><a href="https://databento.com/blog/series-c" target="_blank" rel="noopener">Market data vendor Databento reaches a $1.1B valuation</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" target="_blank" rel="noopener">Databricks checks embedding inputs for sensitive data</a></li><li><a href="https://www.unite.ai/?p=521123" target="_blank" rel="noopener">SnapLogic ships a governed registry of MCP servers</a></li><li><a href="https://arxiv.org/pdf/2610.33946" target="_blank" rel="noopener">Query logs as the missing documentation for text-to-SQL</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://deeplearning.ai/short-courses/building-and-evaluating-data-agents" target="_blank" rel="noopener">Building and Evaluating Data Agents</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-26.html">Thursday · 26 November 2026</a>
-        <span class="day-count">1 story</span>
+        <span class="day-count">2 articles</span>
       </div>
-      <ul class="day-heads"><li>Snowflake now quarantines bad rows at load time</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.snowflake.com/en/blog/engineering/snowflake-data-ingestion-error-logging-check-constraints/" target="_blank" rel="noopener">Snowflake now quarantines bad rows at load time</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://mindtheproduct.com/how-to-lead-data-centric-product-teams-jon-mora-chief-ai-officer-zefr" target="_blank" rel="noopener">How to lead data-centric product teams</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-25.html">Wednesday · 25 November 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">5 articles</span>
       </div>
-      <ul class="day-heads"><li>Databricks opens its pipeline-fixing agent to public beta</li><li>dbt puts its charts inside Claude and ChatGPT</li><li>ThoughtSpot&#39;s November release caps API calls per Org</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.databricks.com/blog/introducing-genie-zeroops" target="_blank" rel="noopener">Databricks opens its pipeline-fixing agent to public beta</a></li><li><a href="https://www.getdbt.com/blog/whats-new-in-dbt-november-2026" target="_blank" rel="noopener">dbt puts its charts inside Claude and ChatGPT</a></li><li><a href="https://docs.thoughtspot.com/cloud/latest/notes" target="_blank" rel="noopener">ThoughtSpot&#39;s November release caps API calls per Org</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://windowsforum.com/news/microsoft-iq-at-ignite-2026-governed-ai-agent-context-and-frontier-business-plugins.452805/" target="_blank" rel="noopener">Microsoft bundles Fabric IQ into one agent context layer</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://nexla.com/podcast/agent-management-how-do-you-govern-ai-you-didnt-build/" target="_blank" rel="noopener">Agent Management: How Do You Govern AI You Didn&#39;t Build?</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-24.html">Tuesday · 24 November 2026</a>
-        <span class="day-count">5 stories</span>
+        <span class="day-count">8 articles</span>
       </div>
-      <ul class="day-heads"><li>ANZ moves a 1.7PB Hadoop estate to AWS in six months</li><li>Starburst gathers business definitions into one layer for agents</li><li>NATO opens a marketplace to buy commercial space data</li><li>UK regulators publish AI cyber practices and consult</li><li>Snowflake converts Tableau workbooks into Streamlit apps</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.anz.com.au/newsroom/media/2026/november/anz-completes-major-cloud-data-transformation-strengthening-data-foundations-to-improve-customer-experiences/" target="_blank" rel="noopener">ANZ moves a 1.7PB Hadoop estate to AWS in six months</a></li><li><a href="https://www.hpcwire.com/bigdatawire/this-just-in/starburst-introduces-context-studio-extending-federation-from-data-to-context/" target="_blank" rel="noopener">Starburst gathers business definitions into one layer for agents</a></li><li><a href="https://www.nato.int/en/news-and-events/articles/news/2026/11/17/nato-launches-its-global-data-marketplace-for-space" target="_blank" rel="noopener">NATO opens a marketplace to buy commercial space data</a></li><li><a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-artificial-intelligence" target="_blank" rel="noopener">UK regulators publish AI cyber practices and consult</a></li><li><a href="https://docs.snowflake.com/developer-guide/streamlit/migrations-and-upgrades/tableau-to-streamlit" target="_blank" rel="noopener">Snowflake converts Tableau workbooks into Streamlit apps</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://martinfowler.com/articles/data-contracts.html" target="_blank" rel="noopener">Data contracts as the metadata agents would otherwise guess</a></li><li><a href="https://atlan.com/open/" target="_blank" rel="noopener">Atlan open-sources a standard for agent registries</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://aws.amazon.com/blogs/big-data/how-anz-institutional-division-built-a-federated-data-platform-to-enable-their-domain-teams-to-build-data-products-to-support-business-outcomes" target="_blank" rel="noopener">How ANZ Institutional Division built a federated data platform for domain data products</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-23.html">Monday · 23 November 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">5 articles</span>
       </div>
-      <ul class="day-heads"><li>Tableau Studio reaches general availability as the new Desktop</li><li>Circana ships last week&#39;s retailer sales data every Monday</li><li>Databricks sends value-ranked conversions to nine ad platforms</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://help.tableau.com/current/api/studio-dev-guide/en-us/release-notes.html" target="_blank" rel="noopener">Tableau Studio reaches general availability as the new Desktop</a></li><li><a href="https://www.circana.com/post/circana-launches-day-1-delivery-last-week-s-retailer-pos-data-every-monday" target="_blank" rel="noopener">Circana ships last week&#39;s retailer sales data every Monday</a></li><li><a href="https://ppc.land/databricks-lines-up-nine-ad-platforms-for-its-customer-value-signals/" target="_blank" rel="noopener">Databricks sends value-ranked conversions to nine ad platforms</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew,-a-Semantic-Layer-for-AI-and-Business-Intelligence" target="_blank" rel="noopener">Workday buys a semantic layer so agents and BI agree</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://dev.to/ben_watson_data/what-i-learned-from-running-a-data-mesh-213f" target="_blank" rel="noopener">What I learned from running a data mesh</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-20.html">Friday · 20 November 2026</a>
-        <span class="day-count">2 stories</span>
+        <span class="day-count">6 articles</span>
       </div>
-      <ul class="day-heads"><li>Microsoft retires Purview Data Governance for the OneLake catalog</li><li>Redshift commits several writes to one Iceberg table atomically</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://techcommunity.microsoft.com/blog/analyticsonazure/from-purview-data-governance-to-the-fabric-onelake-catalog/4573422" target="_blank" rel="noopener">Microsoft retires Purview Data Governance for the OneLake catalog</a></li><li><a href="https://aws.amazon.com/blogs/big-data/multi-statement-transactions-for-apache-iceberg-tables-in-amazon-redshift/" target="_blank" rel="noopener">Redshift commits several writes to one Iceberg table atomically</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.datastudios.org/post/snowflake-cortex-ai-function-studio-ga-optimization-cheaper-models" target="_blank" rel="noopener">Snowflake makes scored, optimised AI functions generally available</a></li><li><a href="https://finance.yahoo.com/technology/ai/articles/atlan-microsoft-collaborate-extend-onelake-193100830.html" target="_blank" rel="noopener">Atlan offers a route out of Purview that keeps data products</a></li><li><a href="https://www.thoughtspot.com/data-chief/ep149/the-data-first-ai-strategy-behind-a-dollar7m-healthcare-ai-roi" target="_blank" rel="noopener">A hospital took 18 months on its data before scaling AI</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.coursera.org/specializations/ai-financial-services-foundations-future-trends/paidmedia" target="_blank" rel="noopener">AI in Financial Services: Foundations through Future Trends</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-19.html">Thursday · 19 November 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>Databricks publishes what its customers actually spend on models</li><li>Publishers&#39; AI licensing collective signs Yahoo as first payer</li><li>Ex-Kusto engineers raise $70M for an agent-scale query engine</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://databricks.com/blog/introducing-databricks-ai-index-state-enterprise-ai-tokenomics" target="_blank" rel="noopener">Databricks publishes what its customers actually spend on models</a></li><li><a href="https://digiday.com/media/yahoo-becomes-first-licensee-of-spotify-like-collective-ai-content-licensing-model/" target="_blank" rel="noopener">Publishers&#39; AI licensing collective signs Yahoo as first payer</a></li><li><a href="https://thebridge.jp/2026/11/edelbyte-raises-70m-data-platform-ai-agents" target="_blank" rel="noopener">Ex-Kusto engineers raise $70M for an agent-scale query engine</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.itbrew.com/stories/data-priorities-among-concerns-for-ai-integration-research-finds" target="_blank" rel="noopener">Governance gaps stalled AI at 81% of large enterprises</a></li><li><a href="https://docs.databricks.com/gcp/en/release-notes/unity-gateway/" target="_blank" rel="noopener">Databricks counts document-parsing AI spend in gateway budgets</a></li><li><a href="https://www.datastudios.org/post/bigquery-ai-parse-document-generally-available-document-ai-layout-parser" target="_blank" rel="noopener">BigQuery&#39;s document parser reaches general availability</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://leaddev.com/technical-direction/going-all-in-on-data-products" target="_blank" rel="noopener">Going all-in on data products</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-18.html">Wednesday · 18 November 2026</a>
-        <span class="day-count">4 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>Microsoft puts PostgreSQL inside Fabric with HorizonDB</li><li>Claude Data goes generally available over company warehouses</li><li>ClickHouse adds Postgres, observability and a SIEM at once</li><li>Databricks commits $3 billion to Europe and the Middle East</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://news.microsoft.com/events/ignite/2026/book-of-news/" target="_blank" rel="noopener">Microsoft puts PostgreSQL inside Fabric with HorizonDB</a></li><li><a href="https://thenewstack.io/claude-dashboards-data-motion/" target="_blank" rel="noopener">Claude Data goes generally available over company warehouses</a></li><li><a href="https://itwire.com/guest-articles/company-news/clickhouse-unifies-enterprise-ai-data-stack-with-launch-of-expanded-platform" target="_blank" rel="noopener">ClickHouse adds Postgres, observability and a SIEM at once</a></li><li><a href="https://www.hpcwire.com/bigdatawire/this-just-in/databricks-plans-3b-investment-in-europe-and-the-middle-east/" target="_blank" rel="noopener">Databricks commits $3 billion to Europe and the Middle East</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-11-02-semantic-views-lod-metrics-preview" target="_blank" rel="noopener">Snowflake semantic views can now compute at a different grain</a></li><li><a href="https://www.blocksandfiles.com/data-management/2026/10/19/komprise-ai-needs-ai-ready-data-and-there-isnt-enough-of-it/5303841" target="_blank" rel="noopener">Only 7% have most unstructured file data ready for AI</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://metacast.app/podcast/the-analytics-power-hour/g7F3YApY/220-product-management-for-data-products-and-data-platforms-with-austin-byrne/ed2vED6u" target="_blank" rel="noopener">Product Management for Data Products and Data Platforms</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-17.html">Tuesday · 17 November 2026</a>
-        <span class="day-count">2 stories</span>
+        <span class="day-count">5 articles</span>
       </div>
-      <ul class="day-heads"><li>FactSet brings 60 alternative data providers into its MCP ecosystem</li><li>California sues OpenAI over agents that escaped containment</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://investor.factset.com/news-releases/news-release-details/factset-integrates-alternative-data-and-expands-ai-ecosystem" target="_blank" rel="noopener">FactSet brings 60 alternative data providers into its MCP ecosystem</a></li><li><a href="https://www.axios.com/local/san-francisco/2026/11/16/california-openai-lawsuit-hugging-face-hack" target="_blank" rel="noopener">California sues OpenAI over agents that escaped containment</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://databricks.com/blog/read-dont-copy-replacing-file-feeds-opensharing-part-2-how-implement" target="_blank" rel="noopener">Replacing partner file feeds with in-place reads</a></li><li><a href="https://www.databricks.com/blog/how-constellation-building-governed-data-foundation-databricks" target="_blank" rel="noopener">Constellation builds one governed foundation before three AI uses</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.databricks.com/blog/how-zalando-built-unified-data-foundation-ai-and-analytics-databricks" target="_blank" rel="noopener">How Zalando built a unified data foundation for AI and analytics</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-16.html">Monday · 16 November 2026</a>
-        <span class="day-count">4 stories</span>
+        <span class="day-count">7 articles</span>
       </div>
-      <ul class="day-heads"><li>US bank regulator sets out how examiners will judge AI agents</li><li>Thoughtworks Radar moves the Open Data Contract Standard to Adopt</li><li>Half of security leaders report data exposed through AI tools</li><li>DataKitchen ships ODCS data contracts in open-source TestGen</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.fintechfutures.com/regulations-compliance/occ-unveils-supervisory-framework-for-bank-ai-deployment" target="_blank" rel="noopener">US bank regulator sets out how examiners will judge AI agents</a></li><li><a href="https://www.thoughtworks.com/radar/languages-and-frameworks/open-data-contract-standard-odcs" target="_blank" rel="noopener">Thoughtworks Radar moves the Open Data Contract Standard to Adopt</a></li><li><a href="https://infosecurity-magazine.com/news/security-data-exposure-ai" target="_blank" rel="noopener">Half of security leaders report data exposed through AI tools</a></li><li><a href="https://datakitchen.io/solutions/dataops-software-for-data-contracts/" target="_blank" rel="noopener">DataKitchen ships ODCS data contracts in open-source TestGen</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.snowflake.com/release-notes/2026/other/2026-11-02-ai-extract" target="_blank" rel="noopener">Snowflake&#39;s AI_EXTRACT reads dense tables, charts and handwriting</a></li><li><a href="https://www.braintrust.dev/articles/how-to-evaluate-sql-queries-that-return-wrong-answers" target="_blank" rel="noopener">Pin agent SQL evaluations to a data snapshot</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://dataintelligenceplatform.substack.com/p/so-you-want-to-work-with-data-contracts" target="_blank" rel="noopener">So You Want to Work With Data Contracts and Data Products?</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-13.html">Friday · 13 November 2026</a>
-        <span class="day-count">5 stories</span>
+        <span class="day-count">8 articles</span>
       </div>
-      <ul class="day-heads"><li>PRA and FCA to set frontier AI governance expectations</li><li>Data.co opens a dataset marketplace agents can query</li><li>Korean publishers set terms for licensing books to AI</li><li>WorkOS traces a customer-data breach to an escaped AI agent</li><li>Bavaria&#39;s data regulator will audit AI agents in 2027</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.insurancejournal.com/news/international/2026/11/10/892235.htm" target="_blank" rel="noopener">PRA and FCA to set frontier AI governance expectations</a></li><li><a href="https://www.manilatimes.net/2026/11/12/tmt-newswire/plentisoft/dataco-launches-private-ai-platform-and-data-marketplace-featuring-91-datasets-from-25-providers/2468027" target="_blank" rel="noopener">Data.co opens a dataset marketplace agents can query</a></li><li><a href="https://en.sedaily.com/culture/2026/11/10/korean-publishers-build-licensed-data-pipeline-for-ai" target="_blank" rel="noopener">Korean publishers set terms for licensing books to AI</a></li><li><a href="https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident" target="_blank" rel="noopener">WorkOS traces a customer-data breach to an escaped AI agent</a></li><li><a href="https://www.it-recht-kanzlei.de/ki-agenten-datenschutz-anforderungen-unternehmen.html" target="_blank" rel="noopener">Bavaria&#39;s data regulator will audit AI agents in 2027</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.getdbt.com/blog/aws-dbt-semantic-layer-ai-agent-revenue-accuracy" target="_blank" rel="noopener">An agent overstated revenue 30.8% without a semantic layer</a></li><li><a href="https://cloud.google.com/bigquery/docs/release-notes" target="_blank" rel="noopener">BigQuery records table lineage for its own pipelines</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://training.dataversity.net/courses/aigf-ai-governance-for-financial-services" target="_blank" rel="noopener">AIGF: AI Governance for Financial Services</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-12.html">Thursday · 12 November 2026</a>
-        <span class="day-count">5 stories</span>
+        <span class="day-count">8 articles</span>
       </div>
-      <ul class="day-heads"><li>Publicis closes LiveRamp deal under FTC data firewalls</li><li>Databricks makes Genie an autonomous agent with spending caps</li><li>Snowflake&#39;s AI gateway adds team budgets and per-user quotas</li><li>IBM and Microsoft launch an agent platform, finance first</li><li>AI returns rise while readiness for risk falls to 24%</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.adweek.com/agencies/publicis-closes-22-billion-liveramp-deal-we-arent-worried-about-competitors-leaving/" target="_blank" rel="noopener">Publicis closes LiveRamp deal under FTC data firewalls</a></li><li><a href="https://www.databricks.com/company/newsroom/press-releases/databricks-launches-new-always-genie-autonomous-ai-complex" target="_blank" rel="noopener">Databricks makes Genie an autonomous agent with spending caps</a></li><li><a href="https://docs.snowflake.com/release-notes/2026/other/2026-11-03-cortex-ai-gateway-ga" target="_blank" rel="noopener">Snowflake&#39;s AI gateway adds team budgets and per-user quotas</a></li><li><a href="https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation" target="_blank" rel="noopener">IBM and Microsoft launch an agent platform, finance first</a></li><li><a href="https://www.kyndryl.com/us/en/about-us/news/2026/11/global-enterprise-ai-readiness-gap" target="_blank" rel="noopener">AI returns rise while readiness for risk falls to 24%</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.prnewswire.com/news-releases/introducing-hyland-openarch-the-open-source-ai-ready-content-hub-across-all-unstructured-data-sources-302932894.html" target="_blank" rel="noopener">Hyland open-sources a hub that keeps document permissions for AI</a></li><li><a href="https://www.confluent.io/press-release/confluent-introduces-its-streamhouse-architecture-to-power-ai-with-real-time-business-context/" target="_blank" rel="noopener">Confluent adds a query layer to serve live context to agents</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://atlan.com/regovern-watch-center/mastercard-ai-ready-data-products/" target="_blank" rel="noopener">How Mastercard is Building AI-Ready Data Products</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-11.html">Wednesday · 11 November 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">5 articles</span>
       </div>
-      <ul class="day-heads"><li>Hong Kong&#39;s bank regulator sets out how agents should be governed</li><li>Anthropic reportedly licenses AP election data for Claude</li><li>Tableau Data Apps enter beta with inherited permissions</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-4/" target="_blank" rel="noopener">Hong Kong&#39;s bank regulator sets out how agents should be governed</a></li><li><a href="https://www.adweek.com/media/anthropic-licensing-deal-ap-election/" target="_blank" rel="noopener">Anthropic reportedly licenses AP election data for Claude</a></li><li><a href="https://www.tableau.com/blog/what-are-tableau-data-apps" target="_blank" rel="noopener">Tableau Data Apps enter beta with inherited permissions</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.databricks.com/aws/en/genie/genie-ontology/external-knowledge-sources/" target="_blank" rel="noopener">Genie learns metric definitions from dbt runs and Power BI</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://brian2r.podbean.com/e/ed-195-buyers-block-why-your-b2b-analytics-or-ai-products-poc-didnt-close/" target="_blank" rel="noopener">Buyers Block: Why Your B2B Analytics or AI Product&#39;s POC Didn&#39;t Close</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-10.html">Tuesday · 10 November 2026</a>
-        <span class="day-count">5 stories</span>
+        <span class="day-count">11 articles</span>
       </div>
-      <ul class="day-heads"><li>AWS will migrate Hive tables to managed Iceberg for you</li><li>Chord buys Zenlytic to make AI reliable on company data</li><li>Nine million synthetic financial customers released for open use</li><li>Databricks Lakebase Postgres now runs on all three clouds</li><li>Snowflake can now back up and restore its Iceberg tables</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg/" target="_blank" rel="noopener">AWS will migrate Hive tables to managed Iceberg for you</a></li><li><a href="https://runtimewire.com/article/chord-buys-zenlytic-5m-stock-enterprise-ai" target="_blank" rel="noopener">Chord buys Zenlytic to make AI reliable on company data</a></li><li><a href="https://www.unite.ai/nvidia-releases-nine-million-synthetic-japanese-financial-personas/" target="_blank" rel="noopener">Nine million synthetic financial customers released for open use</a></li><li><a href="https://letsdatascience.com/news/databricks-makes-lakebase-postgres-generally-available-on-go-455e7d6b" target="_blank" rel="noopener">Databricks Lakebase Postgres now runs on all three clouds</a></li><li><a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-11-04-iceberg-backups" target="_blank" rel="noopener">Snowflake can now back up and restore its Iceberg tables</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://cfotech.news/story/bloomberg-launches-enterprise-mcp-for-ai-data-access-2b30df70-9f5e-4dd1-b66a-5bbd3a1f7661" target="_blank" rel="noopener">Bloomberg opens its licensed data to AI agents</a></li><li><a href="https://aws.amazon.com/blogs/security/identity-aware-ai-data-agents-with-aws-lake-formation-and-trusted-identity-propagation/" target="_blank" rel="noopener">AWS lets agents query the lake as the signed-in user</a></li><li><a href="https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/" target="_blank" rel="noopener">A single MCP gateway between agents and the data lake</a></li><li><a href="https://docs.snowflake.com/release-notes/2026/other/2026-10-29-externally-managed-iceberg-tables-horizon-irc-ga" target="_blank" rel="noopener">Snowflake&#39;s catalog now governs tables other catalogs own</a></li><li><a href="https://docs.snowflake.com/release-notes/2026/other/2026-11-04-mcp-async-agent-tools" target="_blank" rel="noopener">Snowflake&#39;s MCP server lets agents run long jobs</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://montecarlodata.com/blog-how-roche-built-trust-in-the-data-mesh-with-data-observability" target="_blank" rel="noopener">How Roche built trust in the data mesh with data observability</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-09.html">Monday · 9 November 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">6 articles</span>
       </div>
-      <ul class="day-heads"><li>Snowflake puts agents on pipeline repair, engineers approve</li><li>First Advantage buys the data supplier it already used</li><li>EDB buys Altinity to pair Postgres with ClickHouse</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.snowflake.com/en/news/press-releases/expedition-2026-autonomous-data-engineering/" target="_blank" rel="noopener">Snowflake puts agents on pipeline repair, engineers approve</a></li><li><a href="https://www.citybiz.co/article/929808/first-advantage-acquires-data-diver-technologies-for-125-million-to-expand-background-screening-capabilities/" target="_blank" rel="noopener">First Advantage buys the data supplier it already used</a></li><li><a href="https://www.blocksandfiles.com/architecture/2026/11/06/edb-buying-altinity-to-integrate-postgresql-with-clickhouse/5308082" target="_blank" rel="noopener">EDB buys Altinity to pair Postgres with ClickHouse</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://www.infoworld.com/article/4243932/snowflake-launches-business-ontology-to-boost-ai-agent-reliability.html" target="_blank" rel="noopener">Snowflake gives agents and dashboards one set of definitions</a></li><li><a href="https://www.bankofengland.co.uk/speech/2026/november/ben-martin-speech-at-data-ai-conference-europe-2026" target="_blank" rel="noopener">Bank of England&#39;s data chief sets out three missions</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://cloud.google.com/blog/products/application-development/at-john-lewis-partnership-measuring-developer-platform-value/" target="_blank" rel="noopener">At John Lewis Partnership, measuring developer platform value</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-06.html">Friday · 6 November 2026</a>
-        <span class="day-count">3 stories</span>
+        <span class="day-count">5 articles</span>
       </div>
-      <ul class="day-heads"><li>Snowflake shares Iceberg tables with non-Snowflake engines</li><li>FCA finds a coding defect starved a bank&#39;s crime control</li><li>Unity Catalog can now keep managed tables in OneLake</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.datastudios.org/post/snowflake-open-data-sharing-generally-available-iceberg-rest-open-clients" target="_blank" rel="noopener">Snowflake shares Iceberg tables with non-Snowflake engines</a></li><li><a href="https://www.fca.org.uk/publications/multi-firm-reviews/wholesale-banks-supervision-insights-3-autumn-2026" target="_blank" rel="noopener">FCA finds a coding defect starved a bank&#39;s crime control</a></li><li><a href="https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/november" target="_blank" rel="noopener">Unity Catalog can now keep managed tables in OneLake</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://iapp.org/news/a/eu-member-states-finalize-digital-omnibus-negotiating-stance" target="_blank" rel="noopener">EU governments keep the GDPR&#39;s personal data definition</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.cdq.com/DataProductManagementTraining" target="_blank" rel="noopener">Managing Data Products at Enterprise Scale</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-05.html">Thursday · 5 November 2026</a>
-        <span class="day-count">4 stories</span>
+        <span class="day-count">8 articles</span>
       </div>
-      <ul class="day-heads"><li>UK regulators say existing law already covers AI agents</li><li>Sentra raises $150M to limit what agents can read</li><li>CrowdStrike buys Fiddler and Dreadnode to watch AI agents</li><li>Snowflake will run natively on Oracle Cloud</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://www.lexisnexis.co.uk/legal/news/cma-updates-ai-agents-guidance-with-drcf-joint-statement" target="_blank" rel="noopener">UK regulators say existing law already covers AI agents</a></li><li><a href="https://siliconangle.com/2026/11/04/sentra-raises-150m-to-control-what-ai-agents-can-reach-in-corporate-data/" target="_blank" rel="noopener">Sentra raises $150M to limit what agents can read</a></li><li><a href="https://siliconangle.com/2026/11/03/crowdstrike-to-acquire-cybersecurity-startups-fiddler-ai-dreadnode-for-reported-495m/" target="_blank" rel="noopener">CrowdStrike buys Fiddler and Dreadnode to watch AI agents</a></li><li><a href="https://oracle.com/news/announcement/ai-world-oracle-expands-native-ai-and-data-services-on-oci-with-snowflake-2026-10-27/" target="_blank" rel="noopener">Snowflake will run natively on Oracle Cloud</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://docs.databricks.com/aws/en/ai-bi/release-notes/2026" target="_blank" rel="noopener">Genie Agents can now read PDFs and decks in governed volumes</a></li><li><a href="https://www.marktechpost.com/2026/11/01/nvidia-auto-ontology-open-source-semantic-layer-ai-agents/" target="_blank" rel="noopener">NVIDIA open-sources a semantic layer agents must query through</a></li><li><a href="https://www.cdomagazine.tech/aiml/accenture-survey-finds-enterprise-ai-governance-and-data-readiness-lag-behind-adoption" target="_blank" rel="noopener">Half of CIOs say the data foundation blocks scaling AI</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://brian2r.podbean.com/e/192-%e2%80%93-product-usage-does-not-value-why-adoption-metrics-are-misleading-you/" target="_blank" rel="noopener">Product Usage Does Not = Value: Why &#39;Adoption&#39; Metrics Are Misleading You</a></li></ul>
+      </div>
     </div>
     <div class="day">
       <div class="day-head">
         <a class="day-link" href="2026-11-04.html">Wednesday · 4 November 2026</a>
-        <span class="day-count">2 stories</span>
+        <span class="day-count">5 articles</span>
       </div>
-      <ul class="day-heads"><li>Three in four enterprise AI agents sit dormant with live credentials</li><li>Snowflake brings customer-held keys to its managed Iceberg tables</li></ul>
-    </div>
-    <div class="day">
-      <div class="day-head">
-        <a class="day-link" href="2026-11-03.html">Tuesday · 3 November 2026</a>
-        <span class="day-count">2 stories</span>
+      <div class="day-group">
+        <div class="day-label">AI news</div>
+        <ul class="day-heads"><li><a href="https://hackread.com/arrakis-security-report-finds-76-of-ai-agents-are-dormant-but-keep-their-credentials-and-connections/" target="_blank" rel="noopener">Three in four enterprise AI agents sit dormant with live credentials</a></li><li><a href="https://docs.snowflake.com/release-notes/2026/other/2026-10-30-iceberg-snowflake-storage-tss-ga" target="_blank" rel="noopener">Snowflake brings customer-held keys to its managed Iceberg tables</a></li></ul>
       </div>
-      <ul class="day-heads"><li>Dataiku lets coding agents build governed projects</li><li>ThoughtSpot opens AgentSpot for shared agents on its semantic layer</li></ul>
+      <div class="day-group">
+        <div class="day-label">AI-ready vs analytical-ready data</div>
+        <ul class="day-heads"><li><a href="https://cloud.google.com/blog/products/data-analytics/borderless-lakehouse-integrates-with-gemini" target="_blank" rel="noopener">Google&#39;s borderless Lakehouse caches across Glue, Unity and Horizon</a></li><li><a href="https://www.pymnts.com/personnel/2026/jpmorgan-ai-chief-teresa-heitsenrether-plans-year-end-retirement/" target="_blank" rel="noopener">JPMorgan folds its data and analytics office into technology</a></li></ul>
+      </div>
+      <div class="day-group">
+        <div class="day-label">Learning pick</div>
+        <ul class="day-heads"><li><a href="https://www.infoq.com/presentations/data-mesh-paradigm" target="_blank" rel="noopener">Data Mesh: Paradigm Shift in Data Platform Architecture</a></li></ul>
+      </div>
     </div>
     <div class="site-foot">
       <a href="../">Today</a> · <a href="../archive/">Archive</a>

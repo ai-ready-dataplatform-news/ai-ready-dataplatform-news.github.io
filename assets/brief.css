@@ -189,10 +189,25 @@
   .day-link:hover { border-bottom-color: var(--clay); }
   .day-count { font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
     color: var(--ink-grey); }
-  .day-heads { list-style: none; margin: 10px 0 0; padding: 0; max-width: 46em; }
+  .day-heads { list-style: none; margin: 4px 0 0; padding: 0; max-width: 46em; }
   .day-heads li { color: var(--ink-soft); padding: 3px 0 3px 16px; position: relative; }
   .day-heads li::before { content: '·'; position: absolute; left: 4px;
     color: var(--ink-grey); }
+  /* Each group under a date is labelled the way its section is on the page. */
+  .day-group { margin-top: 12px; }
+  .day-label { font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--ink-grey); }
+  /* Same link treatment as a day page: an underline, not colour, and the arrow
+     that says it opens in a new tab, in words for a screen reader. */
+  .day-heads a { color: inherit; text-decoration: none;
+    border-bottom: 1px solid var(--hairline); }
+  .day-heads a:hover { border-bottom-color: var(--clay); }
+  .day-heads a:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px;
+    border-radius: 2px; }
+  .day-heads a::after { content: "\2197";
+    content: "\2197" / " (opens in a new tab)";
+    font-size: .8em; margin-left: .2em; color: var(--ink-grey);
+    display: inline-block; text-decoration: none; }
 
   .site-foot { border-top: 1px solid var(--hairline); margin-top: 44px;
     padding-top: 20px; font-size: 13px; color: var(--ink-grey); }
