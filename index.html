@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI-Ready Data Platform Brief · Monday 21 December 2026</title>
+<title>The AI-Ready Data Platform Brief · Tuesday 22 December 2026</title>
 <meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The AI-Ready Data Platform Brief">
@@ -32,7 +32,7 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
 <div class="band band-top">
   <div class="inner">
     <div class="masthead">The AI-Ready Data Platform Brief</div>
-    <div class="day-date">Monday · 21 December 2026</div>
+    <div class="day-date">Tuesday · 22 December 2026</div>
     <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
     <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
     <a class="archive-link" href="archive/">Browse the last 30 days in the archive &rarr;</a>
@@ -44,9 +44,9 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     
   <section class="quote">
     <h2 class="heading">On leading</h2>
-    <blockquote>Seek first to understand, then to be understood.</blockquote>
-    <div class="attribution">Stephen R. Covey · The 7 Habits of Highly Effective People</div>
-    <p class="quote-prompt">In your hardest conversation today, ask a second question before making your case.</p>
+    <blockquote>Leadership is not about being in charge. It is about taking care of those in your charge.</blockquote>
+    <div class="attribution">Simon Sinek · Leaders Eat Last</div>
+    <p class="quote-prompt">Find who on your team is carrying something alone and take part of it.</p>
   </section>
     
   <section class="news">
@@ -55,46 +55,19 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://www.storagenewsletter.com/2026/12/10/immuta-introduces-autonomous-authorization-to-give-ai-agents-the-right-data-for-the-right-person-at-the-moment-they-need-it/" target="_blank" rel="noopener">Immuta lets agents act for a person without borrowing their identity</a></div>
-        <p class="item-line">Immuta announced Autonomous Authorization on 8 December: rather than an agent impersonating the user with that person&#39;s credentials, Immuta decides what data the agent may use on that person&#39;s behalf, passes the decision to the data platform to enforce, ends access when the task ends and logs every request; Dynamic Review Flows and Agentic OBO are available now and Authorization Connect is in private preview. <span class="item-meta">StorageNewsletter, on Immuta&#39;s announcement at the Gartner IAM Summit, 8 December 2026 · 2026-12-10</span></p>
+        <div class="item-title"><a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-agents-slack-preview" target="_blank" rel="noopener">Snowflake&#39;s agents now answer questions inside Slack</a></div>
+        <p class="item-line">Cortex Agents for Slack entered preview on 8 December: people ask questions of Snowflake data by direct message or @mention after authenticating to their own account, installation runs only from Snowsight, one Snowflake account connects per Slack workspace, and channel conversations run with secondary roles disabled while direct messages use them. <span class="item-meta">Snowflake release notes, 8 December 2026 · 2026-12-08</span></p>
         
-        <p class="item-sowhat">Most agent pilots still run on the user&#39;s own token, which gives the agent everything that person can see. A platform team designing agent access now has a named alternative to weigh: a per-task, per-person grant decided outside the agent and enforced in the warehouse.</p>
+        <p class="item-sowhat">This is the access question for conversational analytics made concrete: the same question can return different answers in a shared channel and a private message because the role context differs. A platform team putting a governed gold layer behind chat has to decide which role context is the canonical one before rollout, not after.</p>
       </div>
     </li>
     <li>
       <span class="numeral">02</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/" target="_blank" rel="noopener">An attacker&#39;s AI agent spent 54 hours inside a finance firm</a></div>
-        <p class="item-line">Group-IB says it recovered an AI agent&#39;s own logs from an attacker&#39;s server showing 54 hours inside an unnamed financial company, writing more than 2,000 attack templates and about 400 scripts and reaching 15.6 million records, though the release says reached rather than exfiltrated; it counts AI-driven intrusions at 54 financial organisations between August and early December, against one in the first half of the year. <span class="item-meta">Group-IB press release, 10 December 2026 · 2026-12-10</span></p>
+        <div class="item-title"><a href="https://docs.snowflake.com/release-notes/2026/other/2026-12-10-alter-function-inverse-function-ga" target="_blank" rel="noopener">Snowflake can now prune on detokenized and decrypted columns</a></div>
+        <p class="item-line">Inverse functions for user-defined and external functions reached general availability on 10 December: ALTER FUNCTION links a function such as detokenization or decryption to its inverse, so Snowflake can rewrite a filter on the protected value, prune micro-partitions and cut the number of calls to the original function. <span class="item-meta">Snowflake release notes, 10 December 2026 · 2026-12-10</span></p>
         
-        <p class="item-sowhat">An automated intruder enumerates every table a stolen credential can reach, at machine speed. That moves least-privilege grants, row counts on sensitive tables and query-pattern alerting up the platform&#39;s security backlog, ahead of features that widen access.</p>
-      </div>
-    </li>
-    <li>
-      <span class="numeral">03</span>
-      <div class="item-body">
-        <div class="item-title"><a href="https://fintechfutures.com/venture-capital-funding/reflexivity-52m-series-c-funding-round-lseg" target="_blank" rel="noopener">LSEG leads a $52M round in the AI layer over its data</a></div>
-        <p class="item-line">LSEG led a $52 million Series C in Reflexivity, announced 8 December, deepening a partnership in which Reflexivity&#39;s AI research tools run on LSEG databases and LSEG builds those functions into its Workspace and Teams apps; valuation and LSEG&#39;s own share were not disclosed. <span class="item-meta">FinTech Futures, 8 December 2026 · 2026-12-08</span></p>
-        
-        <p class="item-sowhat">A large data vendor is putting money into the analysis layer that sits on top of its licensed data, not only selling the feed. Anyone pricing or packaging a data product should note that the AI layer over the data is being treated as part of what the vendor sells.</p>
-      </div>
-    </li>
-    <li>
-      <span class="numeral">04</span>
-      <div class="item-body">
-        <div class="item-title"><a href="https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/" target="_blank" rel="noopener">ClickHouse raises $500M at a $25B valuation</a></div>
-        <p class="item-line">ClickHouse announced a $500 million Series E on 14 December led by Goldman Sachs Alternatives at about $25 billion, up from $15 billion in January; it projects annualised revenue above $500 million by the end of 2026, up from $250 million in May, and its CEO named 2028 as a possible IPO date. <span class="item-meta">SiliconANGLE, 14 December 2026, with TheNextWeb coverage · 2026-12-14</span></p>
-        
-        <p class="item-sowhat">A real-time analytics engine doubling revenue in seven months shows where agent query load is going. When agent workloads are being sized for cost, a dedicated fast-query engine beside the lakehouse is now a well-funded option to price against scaling the warehouse.</p>
-      </div>
-    </li>
-    <li>
-      <span class="numeral">05</span>
-      <div class="item-body">
-        <div class="item-title"><a href="https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/amp/" target="_blank" rel="noopener">Cyera reaches $20B selling security for the data agents touch</a></div>
-        <p class="item-line">Cyera raised a $1 billion Series H at a $20 billion valuation on 16 December, led by Cyberstarts with Accel, Blackstone, Coatue, Sequoia and Temasek, up about 67% from $12 billion in June, positioning itself around securing AI agents and the data they reach; it did not disclose revenue. <span class="item-meta">SecurityWeek, on Cyera&#39;s Series H announced 16 December 2026 · 2026-12-16</span></p>
-        
-        <p class="item-sowhat">Data-security posture is consolidating into a few heavily funded platforms that want to sit across every store an agent can read. A platform team buying classification and access monitoring should decide whether that layer lives in the data platform&#39;s own catalog or in an overlay vendor like this one.</p>
+        <p class="item-sowhat">Tokenizing sensitive columns used to carry a query-cost penalty every time someone filtered on the real value. That penalty is part of the cost-per-governed-dataset case for protecting PII at rest, and a platform weighing tokenization against masking now has one less reason to accept the slower option.</p>
       </div>
     </li></ol>
   </section>
@@ -105,18 +78,27 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine" target="_blank" rel="noopener">Databricks rebuilt its billing so corrections never overwrite</a></div>
-        <p class="item-line">A Databricks engineering team describes DBAR, the in-house engine that meters, rates and bills billions of daily usage events across AWS, Azure and Google Cloud: per-cloud adapters normalise usage into one canonical record, rating runs as small independently testable operators, a backdated change reverses the original charge and appends the corrected one, and the team ran it in parallel with the old system for three months before reporting five-nines reconciliation accuracy and a 25% shorter monthly close. <span class="item-meta">Databricks engineering blog, Rachel Jin, 15 December 2026 · 2026-12-15</span></p>
+        <div class="item-title"><a href="https://www.capgemini.com/insights/research-library/the-ai-scaling-gap/" target="_blank" rel="noopener">Capgemini: banks scale AI on shared foundations, not on use cases</a></div>
+        <p class="item-line">Capgemini argues that banks and insurers are stuck with isolated pilots, fragmented data and risk, product and compliance teams working apart, and that the fix is an enterprise foundation of reusable data, architecture and operating model, with accountability for each AI-enabled decision assigned to a named person rather than left to the technology. <span class="item-meta">Capgemini, &#39;The AI scaling gap&#39; point of view for banking and insurance, November 2026 · 2026-11-01</span></p>
         
-        <p class="item-sowhat">Usage data feeding chargeback and cost-per-governed-dataset needs the same discipline: one canonical record, and corrections appended rather than overwritten so any figure can be traced. A platform setting up FinOps reporting has a worked pattern, and a parallel-run period to budget for.</p>
+        <p class="item-sowhat">It supports judging a platform in its foundation phase on reuse — how much of the second and third use case the first one paid for — rather than on adoption. A platform PM making that argument to a steering group has a consultancy&#39;s framing to cite.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.cloud.google.com/bigquery/docs/release-notes" target="_blank" rel="noopener">Unpublishing a BigQuery share now cuts SAP off at once</a></div>
+        <p class="item-line">From 2 December, generally available: unpublishing a share to SAP Business Data Cloud removes the share and ends SAP BDC&#39;s access to the shared Apache Iceberg tables, rather than leaving the consumer with access after the share is withdrawn. <span class="item-meta">BigQuery release notes, 2 December 2026 · 2026-12-02</span></p>
+        
+        <p class="item-sowhat">Revocation is the half of data sharing most governance designs assume rather than test. A platform sharing governed tables with an outside system has a concrete check to add: withdrawing the share must end access, and that should be verified, not inferred from the console.</p>
       </div>
     </li></ol>
     
     <div class="learn">
-      <div class="learn-tag">course · DataCamp, taught by Simla Sivanandan, built with Collibra</div>
-      <div class="learn-title"><a href="https://datacamp.com/courses/artificial-intelligence-governance" target="_blank" rel="noopener">Artificial Intelligence Governance</a></div>
-      <p class="learn-eli5">AI governance is the set of rules and roles that decide who may build or use an AI system, on which data, and how anyone can check later that it behaved. It is different from ethics, which asks what is right, and from risk management, which asks what could go wrong: governance is the machinery that makes those answers stick. In practice that means an inventory of AI systems, an owner for each, documentation of the data and model behind it, and an assessment before it goes live.</p>
-      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> Most of that machinery sits on the data platform: the inventory, lineage, documentation and access records an AI Act conformity assessment asks for. Two hours on the vocabulary makes it easier to decide which governance controls the platform should own as product features and which belong to a separate risk function.</p>
+      <div class="learn-tag">video · Thoughtworks, a recorded conversation with Marty Cagan of SVPG, about 50 minutes</div>
+      <div class="learn-title"><a href="https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era, with Marty Cagan</a></div>
+      <p class="learn-eli5">Most companies run technology teams as a delivery service: someone else decides what to build, and the team builds it to specification. The product operating model turns that round. A team is given a problem to solve and an outcome to move, and gets direct access to the users, the data and the stakeholders it needs to work out what to build. The difference is who owns the decision about what is worth building, and who answers for whether it worked.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> A data platform run as a ticket queue for other teams is a feature team by this definition. Deciding where modelling authority sits, and whether the platform team owns outcomes such as time to onboard or only outputs such as pipelines delivered, is the same choice Cagan describes, made for data.</p>
     </div>
   </section>
     <div class="site-foot">

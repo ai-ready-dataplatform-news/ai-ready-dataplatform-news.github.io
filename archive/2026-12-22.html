@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI-Ready Data Platform Brief · Tuesday 22 December 2026</title>
+<meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The AI-Ready Data Platform Brief">
+<meta property="og:title" content="The AI-Ready Data Platform Brief · Tuesday 22 December 2026">
+<meta property="og:description" content="A daily brief on data products, the platforms beneath them, and the shift from analytical-ready to AI-ready data.">
+<meta property="og:url" content="https://ai-ready-dataplatform-news.github.io/archive/2026-12-22.html">
+<meta property="og:image" content="https://ai-ready-dataplatform-news.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AI-Ready Data Platform Brief, curated by Rathna Muthumanickam">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-ready-dataplatform-news.github.io/archive/2026-12-22.html">
+<link rel="stylesheet" href="../assets/brief.css">
+<script data-goatcounter="https://aireadydata-dailybrief.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+function countArticle(e) {
+  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a, .day-heads a');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.href, title: a.textContent, event: true });
+}
+document.addEventListener('click', countArticle);
+document.addEventListener('auxclick', function (e) { if (e.button === 1) countArticle(e); });
+</script>
+</head>
+<body>
+<div class="band band-top">
+  <div class="inner">
+    <div class="masthead"><a href="../">The AI-Ready Data Platform Brief</a></div>
+    <div class="day-date">Tuesday · 22 December 2026</div>
+    <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
+    <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
+    <div class="top-nav">
+      <a class="archive-link" href="../">&larr; Today</a>
+      <a class="archive-link" href="../archive/">Browse the last 30 days in the archive &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="inner">
+    
+  <section class="quote">
+    <h2 class="heading">On leading</h2>
+    <blockquote>Leadership is not about being in charge. It is about taking care of those in your charge.</blockquote>
+    <div class="attribution">Simon Sinek · Leaders Eat Last</div>
+    <p class="quote-prompt">Find who on your team is carrying something alone and take part of it.</p>
+  </section>
+    
+  <section class="news">
+    <h2 class="heading">AI news for Data Products and Data Platforms</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-agents-slack-preview" target="_blank" rel="noopener">Snowflake&#39;s agents now answer questions inside Slack</a></div>
+        <p class="item-line">Cortex Agents for Slack entered preview on 8 December: people ask questions of Snowflake data by direct message or @mention after authenticating to their own account, installation runs only from Snowsight, one Snowflake account connects per Slack workspace, and channel conversations run with secondary roles disabled while direct messages use them. <span class="item-meta">Snowflake release notes, 8 December 2026 · 2026-12-08</span></p>
+        
+        <p class="item-sowhat">This is the access question for conversational analytics made concrete: the same question can return different answers in a shared channel and a private message because the role context differs. A platform team putting a governed gold layer behind chat has to decide which role context is the canonical one before rollout, not after.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.snowflake.com/release-notes/2026/other/2026-12-10-alter-function-inverse-function-ga" target="_blank" rel="noopener">Snowflake can now prune on detokenized and decrypted columns</a></div>
+        <p class="item-line">Inverse functions for user-defined and external functions reached general availability on 10 December: ALTER FUNCTION links a function such as detokenization or decryption to its inverse, so Snowflake can rewrite a filter on the protected value, prune micro-partitions and cut the number of calls to the original function. <span class="item-meta">Snowflake release notes, 10 December 2026 · 2026-12-10</span></p>
+        
+        <p class="item-sowhat">Tokenizing sensitive columns used to carry a query-cost penalty every time someone filtered on the real value. That penalty is part of the cost-per-governed-dataset case for protecting PII at rest, and a platform weighing tokenization against masking now has one less reason to accept the slower option.</p>
+      </div>
+    </li></ol>
+  </section>
+    
+  <section class="readiness">
+    <h2 class="heading">AI-ready vs analytical-ready data</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.capgemini.com/insights/research-library/the-ai-scaling-gap/" target="_blank" rel="noopener">Capgemini: banks scale AI on shared foundations, not on use cases</a></div>
+        <p class="item-line">Capgemini argues that banks and insurers are stuck with isolated pilots, fragmented data and risk, product and compliance teams working apart, and that the fix is an enterprise foundation of reusable data, architecture and operating model, with accountability for each AI-enabled decision assigned to a named person rather than left to the technology. <span class="item-meta">Capgemini, &#39;The AI scaling gap&#39; point of view for banking and insurance, November 2026 · 2026-11-01</span></p>
+        
+        <p class="item-sowhat">It supports judging a platform in its foundation phase on reuse — how much of the second and third use case the first one paid for — rather than on adoption. A platform PM making that argument to a steering group has a consultancy&#39;s framing to cite.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.cloud.google.com/bigquery/docs/release-notes" target="_blank" rel="noopener">Unpublishing a BigQuery share now cuts SAP off at once</a></div>
+        <p class="item-line">From 2 December, generally available: unpublishing a share to SAP Business Data Cloud removes the share and ends SAP BDC&#39;s access to the shared Apache Iceberg tables, rather than leaving the consumer with access after the share is withdrawn. <span class="item-meta">BigQuery release notes, 2 December 2026 · 2026-12-02</span></p>
+        
+        <p class="item-sowhat">Revocation is the half of data sharing most governance designs assume rather than test. A platform sharing governed tables with an outside system has a concrete check to add: withdrawing the share must end access, and that should be verified, not inferred from the console.</p>
+      </div>
+    </li></ol>
+    
+    <div class="learn">
+      <div class="learn-tag">video · Thoughtworks, a recorded conversation with Marty Cagan of SVPG, about 50 minutes</div>
+      <div class="learn-title"><a href="https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era, with Marty Cagan</a></div>
+      <p class="learn-eli5">Most companies run technology teams as a delivery service: someone else decides what to build, and the team builds it to specification. The product operating model turns that round. A team is given a problem to solve and an outcome to move, and gets direct access to the users, the data and the stakeholders it needs to work out what to build. The difference is who owns the decision about what is worth building, and who answers for whether it worked.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> A data platform run as a ticket queue for other teams is a feature team by this definition. Deciding where modelling authority sits, and whether the platform team owns outcomes such as time to onboard or only outputs such as pipelines delivered, is the same choice Cagan describes, made for data.</p>
+    </div>
+  </section>
+    <div class="site-foot">
+      <a href="../">Today</a> · <a href="../archive/">Archive</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
