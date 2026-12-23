@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI-Ready Data Platform Brief · Tuesday 22 December 2026</title>
+<title>The AI-Ready Data Platform Brief · Wednesday 23 December 2026</title>
 <meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The AI-Ready Data Platform Brief">
@@ -32,7 +32,7 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
 <div class="band band-top">
   <div class="inner">
     <div class="masthead">The AI-Ready Data Platform Brief</div>
-    <div class="day-date">Tuesday · 22 December 2026</div>
+    <div class="day-date">Wednesday · 23 December 2026</div>
     <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
     <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
     <a class="archive-link" href="archive/">Browse the last 30 days in the archive &rarr;</a>
@@ -44,9 +44,9 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     
   <section class="quote">
     <h2 class="heading">On leading</h2>
-    <blockquote>Leadership is not about being in charge. It is about taking care of those in your charge.</blockquote>
-    <div class="attribution">Simon Sinek · Leaders Eat Last</div>
-    <p class="quote-prompt">Find who on your team is carrying something alone and take part of it.</p>
+    <blockquote>Clear is kind. Unclear is unkind.</blockquote>
+    <div class="attribution">Brené Brown · Dare to Lead</div>
+    <p class="quote-prompt">Say the thing you&#39;ve been softening into vagueness — plainly, and once.</p>
   </section>
     
   <section class="news">
@@ -55,19 +55,28 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-agents-slack-preview" target="_blank" rel="noopener">Snowflake&#39;s agents now answer questions inside Slack</a></div>
-        <p class="item-line">Cortex Agents for Slack entered preview on 8 December: people ask questions of Snowflake data by direct message or @mention after authenticating to their own account, installation runs only from Snowsight, one Snowflake account connects per Slack workspace, and channel conversations run with secondary roles disabled while direct messages use them. <span class="item-meta">Snowflake release notes, 8 December 2026 · 2026-12-08</span></p>
+        <div class="item-title"><a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17" target="_blank" rel="noopener">Germany&#39;s top court asks Luxembourg whether AI datasets are lawful</a></div>
+        <p class="item-line">On 17 December the Bundesgerichtshof suspended Kneschke v. LAION (I ZR 281/25) and referred questions to the EU Court of Justice: whether matching images to text descriptions for LAION&#39;s 5.85-billion-pair training dataset counts as text and data mining under the 2019 copyright directive, and whether an opt-out has to name text and data mining explicitly to be effective. <span class="item-meta">beck-aktuell, 17 December 2026 · 2026-12-17</span></p>
         
-        <p class="item-sowhat">This is the access question for conversational analytics made concrete: the same question can return different answers in a shared channel and a private message because the role context differs. A platform team putting a governed gold layer behind chat has to decide which role context is the canonical one before rollout, not after.</p>
+        <p class="item-sowhat">Until Luxembourg rules, the legal footing for training on scraped content in the EU stays open. A platform team licensing external data into model work has a reason to keep provenance and opt-out status as recorded metadata on every dataset, not an assumption made at ingest.</p>
       </div>
     </li>
     <li>
       <span class="numeral">02</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://docs.snowflake.com/release-notes/2026/other/2026-12-10-alter-function-inverse-function-ga" target="_blank" rel="noopener">Snowflake can now prune on detokenized and decrypted columns</a></div>
-        <p class="item-line">Inverse functions for user-defined and external functions reached general availability on 10 December: ALTER FUNCTION links a function such as detokenization or decryption to its inverse, so Snowflake can rewrite a filter on the protected value, prune micro-partitions and cut the number of calls to the original function. <span class="item-meta">Snowflake release notes, 10 December 2026 · 2026-12-10</span></p>
+        <div class="item-title"><a href="https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack" target="_blank" rel="noopener">Hargreaves Lansdown confirms client data taken in cyber attack</a></div>
+        <p class="item-line">The UK investment platform, which serves about 2.2 million customers, said on 9 December that an unauthorised third party had obtained customer data. It says the incident is contained and that it found no evidence that bank details, identity documents or passwords were taken. Later reports say National Insurance numbers were among the data and that former clients are being contacted too. <span class="item-meta">ITV News, 9 December 2026 · 2026-12-09</span></p>
         
-        <p class="item-sowhat">Tokenizing sensitive columns used to carry a query-cost penalty every time someone filtered on the real value. That penalty is part of the cost-per-governed-dataset case for protecting PII at rest, and a platform weighing tokenization against masking now has one less reason to accept the slower option.</p>
+        <p class="item-sowhat">Former clients being written to means their records were still on file. For a regulated platform that turns retention schedules and minimisation of identifiers such as NI numbers into a breach-cost question, and a reason to prove that data past retention is actually deleted.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">03</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://morganstanley.com/insights/articles/enterprise-ai-adoption-increase-survey-2027" target="_blank" rel="noopener">Morgan Stanley: big firms&#39; token spend could double in 2027</a></div>
+        <p class="item-line">Morgan Stanley&#39;s first US Enterprise AI Survey, of 103 executives who make AI spending decisions at companies with at least $500 million in revenue, found token spending is expected to grow faster in 2027, by as much as 100% in the best case. <span class="item-meta">Morgan Stanley Research, 9 December 2026 · 2026-12-09</span></p>
+        
+        <p class="item-sowhat">If pay-per-use model spend can double in a year, it needs to sit inside platform FinOps beside compute and storage. A team pricing cost per governed dataset should decide now whether agent and model calls on that data are charged to the platform or to the consuming domain.</p>
       </div>
     </li></ol>
   </section>
@@ -78,27 +87,36 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://www.capgemini.com/insights/research-library/the-ai-scaling-gap/" target="_blank" rel="noopener">Capgemini: banks scale AI on shared foundations, not on use cases</a></div>
-        <p class="item-line">Capgemini argues that banks and insurers are stuck with isolated pilots, fragmented data and risk, product and compliance teams working apart, and that the fix is an enterprise foundation of reusable data, architecture and operating model, with accountability for each AI-enabled decision assigned to a named person rather than left to the technology. <span class="item-meta">Capgemini, &#39;The AI scaling gap&#39; point of view for banking and insurance, November 2026 · 2026-11-01</span></p>
+        <div class="item-title"><a href="https://docs.databricks.com/gcp/en/ai-bi/release-notes/2026" target="_blank" rel="noopener">Databricks lets its chat agent read raw files, not just tables</a></div>
+        <p class="item-line">From 4 December it is generally available for a Genie agent to analyse files stored in Unity Catalog volumes alongside governed tables, so questions can draw on documents that were never loaded into a table. <span class="item-meta">Databricks AI/BI and Genie release notes, 4 December 2026 · 2026-12-04</span></p>
         
-        <p class="item-sowhat">It supports judging a platform in its foundation phase on reuse — how much of the second and third use case the first one paid for — rather than on adoption. A platform PM making that argument to a steering group has a consultancy&#39;s framing to cite.</p>
+        <p class="item-sowhat">Files in volumes inherit Unity Catalog permissions but not the business definitions of a gold layer. A platform letting conversational access reach them has to decide which volumes count as governed sources, or an agent&#39;s answer can draw on material the dashboard never sees.</p>
       </div>
     </li>
     <li>
       <span class="numeral">02</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://docs.cloud.google.com/bigquery/docs/release-notes" target="_blank" rel="noopener">Unpublishing a BigQuery share now cuts SAP off at once</a></div>
-        <p class="item-line">From 2 December, generally available: unpublishing a share to SAP Business Data Cloud removes the share and ends SAP BDC&#39;s access to the shared Apache Iceberg tables, rather than leaving the consumer with access after the share is withdrawn. <span class="item-meta">BigQuery release notes, 2 December 2026 · 2026-12-02</span></p>
+        <div class="item-title"><a href="https://eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security" target="_blank" rel="noopener">EBA: 99% of EU banks use AI, from a few suppliers</a></div>
+        <p class="item-line">The EBA&#39;s factsheet puts AI use among EU/EEA banks at 99%, up 26 points since 2023, with 92% using general-purpose AI such as large language models. It flags dependence on a small number of technology providers as a new risk, and finds agentic AI in payments at 5% in use and 8% in pilot. <span class="item-meta">European Banking Authority, Innovation Trends Factsheet, 3 December 2026 · 2026-12-03</span></p>
         
-        <p class="item-sowhat">Revocation is the half of data sharing most governance designs assume rather than test. A platform sharing governed tables with an outside system has a concrete check to add: withdrawing the share must end access, and that should be verified, not inferred from the console.</p>
+        <p class="item-sowhat">When nearly every bank uses AI, use stops being a useful measure; supplier concentration becomes the supervisory question instead. A platform PM in financial services should be able to show which model providers each governed dataset can reach, and what an exit from one would take.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">03</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/financial-services/2026/11/18/ai-in-banking-insurance-capital-markets/" target="_blank" rel="noopener">LSEG folded 30 systems and 1,200 datasets into one platform</a></div>
+        <p class="item-line">Microsoft&#39;s financial-services round-up describes LSEG consolidating 30 systems and 1,200 datasets on Microsoft Fabric and cutting product timelines from years to months, with ABN AMRO modernising its financial-crime analytics on the same platform. <span class="item-meta">Microsoft Cloud blog, financial services, 18 November 2026 · 2026-11-18</span></p>
+        
+        <p class="item-sowhat">It is a vendor&#39;s account, but it measures a foundation by consolidation and time-to-product rather than by adoption, which is the argument for how to judge a platform early. The counts of systems retired and datasets governed are the figures worth tracking from day one.</p>
       </div>
     </li></ol>
     
     <div class="learn">
-      <div class="learn-tag">video · Thoughtworks, a recorded conversation with Marty Cagan of SVPG, about 50 minutes</div>
-      <div class="learn-title"><a href="https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan" target="_blank" rel="noopener">Building what matters in the AI era, with Marty Cagan</a></div>
-      <p class="learn-eli5">Most companies run technology teams as a delivery service: someone else decides what to build, and the team builds it to specification. The product operating model turns that round. A team is given a problem to solve and an outcome to move, and gets direct access to the users, the data and the stakeholders it needs to work out what to build. The difference is who owns the decision about what is worth building, and who answers for whether it worked.</p>
-      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> A data platform run as a ticket queue for other teams is a feature team by this definition. Deciding where modelling authority sits, and whether the platform team owns outcomes such as time to onboard or only outputs such as pipelines delivered, is the same choice Cagan describes, made for data.</p>
+      <div class="learn-tag">case study · Thoughtworks, case material from bank engagements</div>
+      <div class="learn-title"><a href="https://www.thoughtworks.com/insights/articles/why-data-mesh-of-data-products-delivers-financial-insights-faster" target="_blank" rel="noopener">Why a data mesh of data products delivers financial insights faster</a></div>
+      <p class="learn-eli5">In most banks, data sits with whoever happened to collect it, and anyone who needs it has to find it, work out what the columns mean and clean it themselves. A data product turns that around. One team owns a set of data from a part of the business, decides who its customers are, and keeps it clean, documented and agreed in meaning so that others can use it without starting from scratch. In the banks described here, the slow part was not technology but the lack of a named owner and a shared glossary of terms.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> This bears on where modelling authority sits. If domains own their data products, the central platform&#39;s job is the paved road and the governance bar; if the platform team owns them, it carries every definition. Either way, a named owner and an agreed glossary are what cut time-to-value, more than the tooling does.</p>
     </div>
   </section>
     <div class="site-foot">
