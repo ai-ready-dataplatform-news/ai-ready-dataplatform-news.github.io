@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI-Ready Data Platform Brief · Friday 25 December 2026</title>
+<meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The AI-Ready Data Platform Brief">
+<meta property="og:title" content="The AI-Ready Data Platform Brief · Friday 25 December 2026">
+<meta property="og:description" content="A daily brief on data products, the platforms beneath them, and the shift from analytical-ready to AI-ready data.">
+<meta property="og:url" content="https://ai-ready-dataplatform-news.github.io/archive/2026-12-25.html">
+<meta property="og:image" content="https://ai-ready-dataplatform-news.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AI-Ready Data Platform Brief, curated by Rathna Muthumanickam">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-ready-dataplatform-news.github.io/archive/2026-12-25.html">
+<link rel="stylesheet" href="../assets/brief.css">
+<script data-goatcounter="https://aireadydata-dailybrief.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+function countArticle(e) {
+  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a, .day-heads a');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.href, title: a.textContent, event: true });
+}
+document.addEventListener('click', countArticle);
+document.addEventListener('auxclick', function (e) { if (e.button === 1) countArticle(e); });
+</script>
+</head>
+<body>
+<div class="band band-top">
+  <div class="inner">
+    <div class="masthead"><a href="../">The AI-Ready Data Platform Brief</a></div>
+    <div class="day-date">Friday · 25 December 2026</div>
+    <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
+    <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
+    <div class="top-nav">
+      <a class="archive-link" href="../">&larr; Today</a>
+      <a class="archive-link" href="../archive/">Browse the last 30 days in the archive &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="inner">
+    
+  <section class="quote">
+    <h2 class="heading">On leading</h2>
+    <blockquote>Becoming is better than being.</blockquote>
+    <div class="attribution">Carol S. Dweck · Mindset</div>
+    <p class="quote-prompt">Swap one judgement you&#39;re holding about someone for a hypothesis about their trajectory.</p>
+  </section>
+    
+  <section class="news">
+    <h2 class="heading">AI news for Data Products and Data Platforms</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://idtechwire.com/honey-badger-acquires-fior-data-to-add-300-million-uk-identity-records/" target="_blank" rel="noopener">Honey Badger buys a 300-million-record UK identity data business</a></div>
+        <p class="item-line">Fraud-risk platform Honey Badger HQ bought Fior Data, the UK identity data business run by Horizon Landings, on 16 December. Fior Data&#39;s partner network holds over 300 million consumer records, which will feed Honey Badger&#39;s fraud score, identity matching, age verification and KYC products, with access due within weeks. Terms were not disclosed, and the record count comes from the company&#39;s own release. <span class="item-meta">ID Tech, 16 December 2026 · 2026-12-16</span></p>
+        
+        <p class="item-sowhat">UK identity data is being bought so it can be sold through a risk product&#39;s API, not licensed as raw files. Anyone pricing an external data product has a comparison to make: the value is in the refresh and the matching wrapped around the records, and the entitlements and lineage have to stay intact when the data is resold through someone else&#39;s product.</p>
+      </div>
+    </li></ol>
+  </section>
+    
+  <section class="readiness">
+    <h2 class="heading">AI-ready vs analytical-ready data</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.techtarget.com/searchdatamanagement/news/366639196/Graphwise-aims-to-boost-AI-accuracy-with-GraphRAG-launch" target="_blank" rel="noopener">Graphwise puts retrieval quality metrics in front of deployment</a></div>
+        <p class="item-line">On 3 December Graphwise released GraphRAG 2.0 alongside GraphDB 12. It lets teams score retrieval and generation quality on standardised metrics, benchmark workflows and track token use before a knowledge-graph-grounded assistant goes live. The vendor claims GraphDB 12 speeds up ingestion and SHACL validation by 10 to 50%. No independent benchmark is published. <span class="item-meta">TechTarget, on Graphwise&#39;s 3 December 2026 release · 2026-12-03</span></p>
+        
+        <p class="item-sowhat">Measuring retrieval before release is becoming a product feature rather than a custom harness. For a platform validating conversational access over a governed gold layer, the useful step is to decide which retrieval and answer-quality measures it will hold every source to, whatever tool ends up computing them.</p>
+      </div>
+    </li></ol>
+    
+    <div class="learn">
+      <div class="learn-tag">blog · Microsoft ISE engineering blog, 7 May 2026 · 2026-05-07</div>
+      <div class="learn-title"><a href="https://devblogs.microsoft.com/ise/llm-sql-query-generation/" target="_blank" rel="noopener">SQL query generation from natural language</a></div>
+      <p class="learn-eli5">When people ask a database a question in plain English, a model has to turn it into SQL, and the hard part is knowing whether the answer is right. This team built a test set from a public benchmark, ran every generated query and compared the results, not the SQL text. Their custom agents reached about 75% accuracy. Databricks Genie did poorly with bare tables and well once column descriptions and domain instructions were added. The lesson is that the description written for people is what makes the model&#39;s answer correct.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> Conversational access on a governed dataset is only as accurate as the metadata attached to it. Agreed business definitions and column descriptions in the catalog are a release requirement, and a fixed test set of questions with known answers is what should decide when access widens to the next dataset.</p>
+    </div>
+  </section>
+    <div class="site-foot">
+      <a href="../">Today</a> · <a href="../archive/">Archive</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
