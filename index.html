@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI-Ready Data Platform Brief · Monday 28 December 2026</title>
+<title>The AI-Ready Data Platform Brief · Tuesday 29 December 2026</title>
 <meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The AI-Ready Data Platform Brief">
@@ -32,7 +32,7 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
 <div class="band band-top">
   <div class="inner">
     <div class="masthead">The AI-Ready Data Platform Brief</div>
-    <div class="day-date">Monday · 28 December 2026</div>
+    <div class="day-date">Tuesday · 29 December 2026</div>
     <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
     <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
     <a class="archive-link" href="archive/">Browse the last 30 days in the archive &rarr;</a>
@@ -44,9 +44,9 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     
   <section class="quote">
     <h2 class="heading">On leading</h2>
-    <blockquote>Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.</blockquote>
-    <div class="attribution">Antoine de Saint-Exupéry · Terre des Hommes, 1939</div>
-    <p class="quote-prompt">Take one thing out of the spec and see whether anyone notices.</p>
+    <blockquote>The function of leadership is to produce more leaders, not more followers.</blockquote>
+    <div class="attribution">Ralph Nader</div>
+    <p class="quote-prompt">Hand over a decision you&#39;d normally make, and back the answer you get.</p>
   </section>
     
   <section class="news">
@@ -55,10 +55,19 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://fourweekmba.com/ai-chatgpt-for-financial-services-11-data-sources-lseg-grata/" target="_blank" rel="noopener">ChatGPT now ships LSEG analyst estimates inside the subscription</a></div>
-        <p class="item-line">On 22 December OpenAI added LSEG&#39;s I/B/E/S analyst estimates and Grata&#39;s private-company profiles to ChatGPT for Financial Services, alongside company screeners and a financial search index. Coverage puts the plan at 11 built-in data sources included with the subscription rather than under separate contracts, with built-in quotes delayed by at least 15 minutes. <span class="item-meta">FourWeekMBA, on OpenAI&#39;s 22 December 2026 update · 2026-12-22</span></p>
+        <div class="item-title"><a href="https://docs.databricks.com/aws/en/ai-gateway/suspend-services" target="_blank" rel="noopener">Databricks lets admins pause a compromised MCP server instantly</a></div>
+        <p class="item-line">A release on 18 December lets Unity Gateway admins suspend an MCP server, a model or a whole model provider during an incident, then resume it without touching permissions or configuration. MCP requests are typically refused within about 30 seconds and model requests within about two minutes; suspending a provider also blocks every model routed through it, fallbacks included. <span class="item-meta">Databricks documentation, from the 18 December 2026 release notes · 2026-12-18</span></p>
         
-        <p class="item-sowhat">Licensed financial data is now being packaged into the assistant itself, so the buyer meets it as a feature, not as a feed. A team pricing an external data product has to decide whether to sell into these bundles, where the brand and the entitlement both sit with the assistant, or to keep licensing direct and accept that the assistant becomes the place analysts look first.</p>
+        <p class="item-sowhat">This gives an incident runbook for agents a real off switch, so &#39;what do we do when an agent misbehaves&#39; can be answered with a control rather than a policy. A platform team putting conversational access onto governed data can now decide who holds that switch and write it into the operating model. The gap to plan for: users with direct USE CONNECTION rights can still reach the MCP server around the gateway.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.databricks.com/aws/en/iceberg/register-unregister" target="_blank" rel="noopener">Unity Catalog can now adopt or release Iceberg tables without copies</a></div>
+        <p class="item-line">A Beta released on 18 December adds REGISTER and UNREGISTER for Iceberg tables. REGISTER turns a table held in another catalog (such as Snowflake or a Hive metastore), or one that exists only as files in object storage, into a Unity Catalog managed table without rewriting data. UNREGISTER hands a table back so another catalog can take it over. <span class="item-meta">Databricks documentation, from the 18 December 2026 release notes · 2026-12-18</span></p>
+        
+        <p class="item-sowhat">It moves catalog lock-in from a one-way decision to one that can be reversed, and that changes the build-versus-buy weighting on the catalog layer. A platform team that can register and release tables in place can price a catalog consolidation, or an exit from one, in days of work rather than a migration project. One caveat for any plan: commits made through the old catalog after registration are not picked up.</p>
       </div>
     </li></ol>
   </section>
@@ -69,18 +78,27 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://itbrief.co.uk/story/google-adds-document-parsing-to-bigquery-for-ai-search" target="_blank" rel="noopener">BigQuery makes parsing and chunking documents plain SQL, now GA</a></div>
-        <p class="item-line">Google made AI.PARSE_DOCUMENT and AI.CHUNK_DOCUMENT generally available in BigQuery, announced in early December. The first uses the Document AI layout parser to pull titles, headings, tables and lists out of files; the second splits the result into chunks of up to 2,000 tokens (1,000 by default) and records the start and end page of each, so retrieval can cite where an answer came from. <span class="item-meta">IT Brief UK, 10 December 2026 · 2026-12-10</span></p>
+        <div class="item-title"><a href="https://itbrief.co.uk/story/most-firms-push-ai-despite-weak-data-nucleo-finds" target="_blank" rel="noopener">Only 6% of UK and Irish firms have fully AI-ready data</a></div>
+        <p class="item-line">Nucleo surveyed 250 senior operational and IT leaders in the UK and Ireland. It found that 88% are pursuing AI initiatives, but only 6% have data fully ready to support them, and only about a third describe their data as mostly or fully ready. More than half say AI is already in production, and the report flags regulated sectors as the most exposed to weak data controls. <span class="item-meta">IT Brief UK, on Nucleo&#39;s survey, 18 December 2026 · 2026-12-18</span></p>
         
-        <p class="item-sowhat">Preparing documents for retrieval moves from a side pipeline into the warehouse, where the same access rules and lineage already apply. The roadmap question is whether document chunks become governed tables with owners and definitions like any gold-layer asset, or stay a one-off pipeline that each AI project rebuilds for itself.</p>
+        <p class="item-sowhat">The gap between AI in production and data that is ready for it is the argument for judging a foundation-phase platform on governed coverage, not adoption. A UK regulated-sector platform PM now has a local, recent number to set beside the roadmap: the share of AI work running on data that someone has actually certified.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://thenewstack.io/anjan-kundavaram-fivetran-interview/" target="_blank" rel="noopener">Fivetran-dbt&#39;s product chief: a semantic layer halves agent costs</a></div>
+        <p class="item-line">In an interview recorded at AWS re:Invent, Anjan Kundavaram, chief product officer of the merged Fivetran and dbt Labs, describes a curated semantic layer as a dictionary that points agents to authoritative definitions and sources. He claims it can cut data-related LLM bills by half or more and recounts a Fortune 500 data executive whose serving-layer costs tripled after agents reached a handful of business units. MetricFlow is being extended for agent workloads. <span class="item-meta">The New Stack, 10 December 2026 · 2026-12-10</span></p>
+        
+        <p class="item-sowhat">The halving figure is a vendor&#39;s claim, not a measured result, but it reframes the semantic layer as a cost control as well as a consistency control. That gives a platform PM a FinOps argument for funding governed metric definitions before agent traffic grows, and a question to put to any vendor: measured on whose workload?</p>
       </div>
     </li></ol>
     
     <div class="learn">
-      <div class="learn-tag">course · DATAVERSITY Training Center (DGIQ + EDW 2025 session, on demand) · 2025</div>
-      <div class="learn-title"><a href="https://training.dataversity.net/courses/dgiq-edw25-the-honest-no-bs-on-data-products" target="_blank" rel="noopener">The Honest No-BS on Data Products</a></div>
-      <p class="learn-eli5">A data product is a set of data that someone has agreed to look after for specific users: it has an owner, a clear description of what it means, a promise about how fresh and correct it will be, and a way to tell whether anyone is using it. A report or a model built on top of that data is a different thing: it is a product that consumes the data product. Mixing the two up is the most common mistake, because teams end up calling every dashboard a data product and nobody owns the data underneath. The session sets out where the line falls, with real examples and the pitfalls that come from blurring it.</p>
-      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> The line between a data product and the analytical or agentic products that consume it is the line between what the platform team owns and what consuming teams build. Writing it down decides where modelling authority sits, and it gives a foundation-phase platform a better headline than adoption: the number of governed datasets that have a named owner and a published contract.</p>
+      <div class="learn-tag">video · dbt Summit 2026 on demand, lightning talk by Sonny Rivera (ThoughtSpot) · 2026-09</div>
+      <div class="learn-title"><a href="https://www.getdbt.com/dbt-summit/on-demand/what-ai-agents-get-wrong-and-how-semantics-fixes-it" target="_blank" rel="noopener">What AI agents get wrong, and how semantics fixes it</a></div>
+      <p class="learn-eli5">When you ask a person for &#39;revenue last quarter&#39;, they know which table to trust, which refunds to subtract and what the finance team means by a quarter. An AI agent writing SQL against raw tables knows none of that, so it picks a plausible table and a plausible formula and gives a confident answer that may not match the dashboard. A semantic layer writes those meanings down once: each metric, how it is calculated, and which data it comes from. Then the agent asks for &#39;revenue&#39; by name instead of rebuilding it, and its answer matches the dashboard because both read the same definition.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> This is the mechanism behind serving analytical and agentic consumers from one governed gold layer without the two drifting apart. The roadmap decision it informs is whether certified metric definitions sit in the platform, owned centrally and read by every BI tool and agent, or get rebuilt in each consuming tool. The second choice is how an agent&#39;s answer stops matching the dashboard.</p>
     </div>
   </section>
     <div class="site-foot">
