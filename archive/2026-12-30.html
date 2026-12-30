@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI-Ready Data Platform Brief · Wednesday 30 December 2026</title>
+<meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The AI-Ready Data Platform Brief">
+<meta property="og:title" content="The AI-Ready Data Platform Brief · Wednesday 30 December 2026">
+<meta property="og:description" content="A daily brief on data products, the platforms beneath them, and the shift from analytical-ready to AI-ready data.">
+<meta property="og:url" content="https://ai-ready-dataplatform-news.github.io/archive/2026-12-30.html">
+<meta property="og:image" content="https://ai-ready-dataplatform-news.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AI-Ready Data Platform Brief, curated by Rathna Muthumanickam">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-ready-dataplatform-news.github.io/archive/2026-12-30.html">
+<link rel="stylesheet" href="../assets/brief.css">
+<script data-goatcounter="https://aireadydata-dailybrief.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+function countArticle(e) {
+  var a = e.target.closest && e.target.closest('.item-title a, .learn-title a, .day-heads a');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: a.href, title: a.textContent, event: true });
+}
+document.addEventListener('click', countArticle);
+document.addEventListener('auxclick', function (e) { if (e.button === 1) countArticle(e); });
+</script>
+</head>
+<body>
+<div class="band band-top">
+  <div class="inner">
+    <div class="masthead"><a href="../">The AI-Ready Data Platform Brief</a></div>
+    <div class="day-date">Wednesday · 30 December 2026</div>
+    <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
+    <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
+    <div class="top-nav">
+      <a class="archive-link" href="../">&larr; Today</a>
+      <a class="archive-link" href="../archive/">Browse the last 30 days in the archive &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="inner">
+    
+  <section class="quote">
+    <h2 class="heading">On leading</h2>
+    <blockquote>A leader takes people where they want to go. A great leader takes people where they don&#39;t necessarily want to go, but ought to be.</blockquote>
+    <div class="attribution">Rosalynn Carter</div>
+    <p class="quote-prompt">Name the unpopular direction you believe is right, and make the case once.</p>
+  </section>
+    
+  <section class="news">
+    <h2 class="heading">AI news for Data Products and Data Platforms</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.databricks.com/aws/en/optimizations/search-optimization" target="_blank" rel="noopener">Databricks makes text search on governed tables generally available</a></div>
+        <p class="item-line">Search optimization, generally available from 17 December, speeds substring, word, LIKE and ILIKE lookups on text columns in Unity Catalog managed Delta and Iceberg tables by skipping files that cannot match, with predictive optimization maintaining it in the background; it replaces the now-deprecated CREATE SEARCH INDEX, but cannot be used on tables that carry row filters or column masks, including those applied by ABAC policies. <span class="item-meta">Databricks documentation, from the 17 December 2026 release notes · 2026-12-17</span></p>
+        
+        <p class="item-sowhat">This puts a real trade-off on the governance roadmap: the tables most likely to be searched by agents and support tools are often the masked ones, and on those this feature is unavailable. A platform PM migrating off full-text indexes has to decide, table by table, whether to keep masking in the table or move sensitive columns into a separate governed view so the searchable table can be optimised.</p>
+      </div>
+    </li></ol>
+  </section>
+    
+  <section class="readiness">
+    <h2 class="heading">AI-ready vs analytical-ready data</h2>
+    <ol class="items">
+    <li>
+      <span class="numeral">01</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.uber.com/us/en/blog/uber-data-lake/" target="_blank" rel="noopener">Uber moved a 750 PB data lake to the cloud without downtime</a></div>
+        <p class="item-line">Uber&#39;s engineers describe three years of moving 750 PB and 1.5 million cores from on-prem Hadoop to Google Cloud, which reached 100% in November 2026. The migration ran zone by zone across seven on-prem zones under a fixed cloud budget. It moved compute pools rather than individual datasets, ran two federated Hive Metastores over one namespace, and allowed writes to each dataset on only one side at a time. <span class="item-meta">Uber Engineering blog, 14 December 2026 · 2026-12-14</span></p>
+        
+        <p class="item-sowhat">The design choice that matters is one write-authoritative home per dataset during the overlap. That is the rule that keeps lineage and quality checks honest while a platform runs two estates at once. A platform PM planning a phased move, or a consolidation onto one catalog, can copy it as an explicit roadmap gate: no dataset is readable in two places unless one of them is declared read-only.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">02</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-semantic-views-composability-preview" target="_blank" rel="noopener">Snowflake semantic views can now import each other&#39;s metrics</a></div>
+        <p class="item-line">A preview released on 11 December adds an IMPORTS clause to CREATE SEMANTIC VIEW, so a new view can be built from another view&#39;s logical tables, relationships and metric definitions. Teams can bring in only chosen facts, dimensions or metrics, and choose whether the source view&#39;s AI instructions and verified queries carry over. A SEMANTIC_VIEW_IMPORTS view shows what depends on what. <span class="item-meta">Snowflake release notes, 11 December 2026 · 2026-12-11</span></p>
+        
+        <p class="item-sowhat">This moves &#39;define a metric once&#39; from a convention to something the platform enforces. Domain semantic models can reuse a central revenue or customer definition instead of copying it, and the dependency is visible when the definition changes. The question for any semantic-layer roadmap is who owns the shared base view, because every agent answer built on an import inherits its mistakes.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">03</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.unite.ai/aws-brings-sagemaker-ai-assets-and-lineage-to-glue-data-catalog/" target="_blank" rel="noopener">AWS catalogs SageMaker models and datasets beside the data</a></div>
+        <p class="item-line">From 10 December, SageMaker AI models, feature groups, evaluators and datasets can be registered in the AWS Glue Data Catalog. The feature is off by default. Once an administrator turns on Glue auto-discovery for an account and Region, SageMaker registers existing and new AI assets as they are created or changed, putting them in the same catalog as the tables they were built from. <span class="item-meta">Unite.AI, on AWS&#39;s 10 December 2026 announcement · 2026-12-10</span></p>
+        
+        <p class="item-sowhat">When models and training datasets sit in the same catalog as tables, &#39;which models used this column?&#39; becomes a lineage query instead of an investigation. That changes what an AI governance control can promise. A platform PM can put model-to-data lineage on the catalog roadmap as a configuration task on AWS, and use it as the benchmark when asking other catalogs the same question.</p>
+      </div>
+    </li></ol>
+    
+    <div class="learn">
+      <div class="learn-tag">case study · Atlan customer story, September 2024 · 2024-09-24</div>
+      <div class="learn-title"><a href="https://atlan.com/customers/kiwi-atlan-data-products/" target="_blank" rel="noopener">Driving accessibility with governed data products: Kiwi.com</a></div>
+      <p class="learn-eli5">Kiwi.com, a travel booking company, had so much data that searching its catalog for &#39;Destination&#39; returned hundreds of thousands of results, so nobody could tell which table to trust. Instead of documenting everything, the team picked a small set of the most important datasets (58 of them) and treated each one as a product: a named owner, a clear description, quality checks and access rules. People then searched those products first, not the raw estate. Atlan reports that this cut the data engineering team&#39;s workload by 53%, because fewer people were asking engineers which data to use.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> The roadmap lesson is about scope. A narrow, certified top tier delivers adoption sooner than catalog coverage does, and the measure that proves it is fewer support questions reaching the platform team, not the number of assets documented. The 53% is the vendor&#39;s figure, so a platform PM should baseline their own support load before making the same claim.</p>
+    </div>
+  </section>
+    <div class="site-foot">
+      <a href="../">Today</a> · <a href="../archive/">Archive</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

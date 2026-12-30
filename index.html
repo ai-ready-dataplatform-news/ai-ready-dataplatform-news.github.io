@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI-Ready Data Platform Brief · Tuesday 29 December 2026</title>
+<title>The AI-Ready Data Platform Brief · Wednesday 30 December 2026</title>
 <meta name="description" content="Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The AI-Ready Data Platform Brief">
@@ -32,7 +32,7 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
 <div class="band band-top">
   <div class="inner">
     <div class="masthead">The AI-Ready Data Platform Brief</div>
-    <div class="day-date">Tuesday · 29 December 2026</div>
+    <div class="day-date">Wednesday · 30 December 2026</div>
     <p class="standfirst">Data products and the platforms beneath them, and the shift from analytics-ready to AI-ready data — each read from the product seat.</p>
     <p class="byline">Curated by <a href="https://www.linkedin.com/in/rathnamuthumanickam">Rathna Muthumanickam</a> with the use of Claude Code. <span class="byline-note">I build data platforms and the data products on top of them. I read this stuff anyway, so I automated the reading and published the result.</span></p>
     <a class="archive-link" href="archive/">Browse the last 30 days in the archive &rarr;</a>
@@ -44,9 +44,9 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     
   <section class="quote">
     <h2 class="heading">On leading</h2>
-    <blockquote>The function of leadership is to produce more leaders, not more followers.</blockquote>
-    <div class="attribution">Ralph Nader</div>
-    <p class="quote-prompt">Hand over a decision you&#39;d normally make, and back the answer you get.</p>
+    <blockquote>A leader takes people where they want to go. A great leader takes people where they don&#39;t necessarily want to go, but ought to be.</blockquote>
+    <div class="attribution">Rosalynn Carter</div>
+    <p class="quote-prompt">Name the unpopular direction you believe is right, and make the case once.</p>
   </section>
     
   <section class="news">
@@ -55,19 +55,10 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://docs.databricks.com/aws/en/ai-gateway/suspend-services" target="_blank" rel="noopener">Databricks lets admins pause a compromised MCP server instantly</a></div>
-        <p class="item-line">A release on 18 December lets Unity Gateway admins suspend an MCP server, a model or a whole model provider during an incident, then resume it without touching permissions or configuration. MCP requests are typically refused within about 30 seconds and model requests within about two minutes; suspending a provider also blocks every model routed through it, fallbacks included. <span class="item-meta">Databricks documentation, from the 18 December 2026 release notes · 2026-12-18</span></p>
+        <div class="item-title"><a href="https://docs.databricks.com/aws/en/optimizations/search-optimization" target="_blank" rel="noopener">Databricks makes text search on governed tables generally available</a></div>
+        <p class="item-line">Search optimization, generally available from 17 December, speeds substring, word, LIKE and ILIKE lookups on text columns in Unity Catalog managed Delta and Iceberg tables by skipping files that cannot match, with predictive optimization maintaining it in the background; it replaces the now-deprecated CREATE SEARCH INDEX, but cannot be used on tables that carry row filters or column masks, including those applied by ABAC policies. <span class="item-meta">Databricks documentation, from the 17 December 2026 release notes · 2026-12-17</span></p>
         
-        <p class="item-sowhat">This gives an incident runbook for agents a real off switch, so &#39;what do we do when an agent misbehaves&#39; can be answered with a control rather than a policy. A platform team putting conversational access onto governed data can now decide who holds that switch and write it into the operating model. The gap to plan for: users with direct USE CONNECTION rights can still reach the MCP server around the gateway.</p>
-      </div>
-    </li>
-    <li>
-      <span class="numeral">02</span>
-      <div class="item-body">
-        <div class="item-title"><a href="https://docs.databricks.com/aws/en/iceberg/register-unregister" target="_blank" rel="noopener">Unity Catalog can now adopt or release Iceberg tables without copies</a></div>
-        <p class="item-line">A Beta released on 18 December adds REGISTER and UNREGISTER for Iceberg tables. REGISTER turns a table held in another catalog (such as Snowflake or a Hive metastore), or one that exists only as files in object storage, into a Unity Catalog managed table without rewriting data. UNREGISTER hands a table back so another catalog can take it over. <span class="item-meta">Databricks documentation, from the 18 December 2026 release notes · 2026-12-18</span></p>
-        
-        <p class="item-sowhat">It moves catalog lock-in from a one-way decision to one that can be reversed, and that changes the build-versus-buy weighting on the catalog layer. A platform team that can register and release tables in place can price a catalog consolidation, or an exit from one, in days of work rather than a migration project. One caveat for any plan: commits made through the old catalog after registration are not picked up.</p>
+        <p class="item-sowhat">This puts a real trade-off on the governance roadmap: the tables most likely to be searched by agents and support tools are often the masked ones, and on those this feature is unavailable. A platform PM migrating off full-text indexes has to decide, table by table, whether to keep masking in the table or move sensitive columns into a separate governed view so the searchable table can be optimised.</p>
       </div>
     </li></ol>
   </section>
@@ -78,27 +69,36 @@ document.addEventListener('auxclick', function (e) { if (e.button === 1) countAr
     <li>
       <span class="numeral">01</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://itbrief.co.uk/story/most-firms-push-ai-despite-weak-data-nucleo-finds" target="_blank" rel="noopener">Only 6% of UK and Irish firms have fully AI-ready data</a></div>
-        <p class="item-line">Nucleo surveyed 250 senior operational and IT leaders in the UK and Ireland. It found that 88% are pursuing AI initiatives, but only 6% have data fully ready to support them, and only about a third describe their data as mostly or fully ready. More than half say AI is already in production, and the report flags regulated sectors as the most exposed to weak data controls. <span class="item-meta">IT Brief UK, on Nucleo&#39;s survey, 18 December 2026 · 2026-12-18</span></p>
+        <div class="item-title"><a href="https://www.uber.com/us/en/blog/uber-data-lake/" target="_blank" rel="noopener">Uber moved a 750 PB data lake to the cloud without downtime</a></div>
+        <p class="item-line">Uber&#39;s engineers describe three years of moving 750 PB and 1.5 million cores from on-prem Hadoop to Google Cloud, which reached 100% in November 2026. The migration ran zone by zone across seven on-prem zones under a fixed cloud budget. It moved compute pools rather than individual datasets, ran two federated Hive Metastores over one namespace, and allowed writes to each dataset on only one side at a time. <span class="item-meta">Uber Engineering blog, 14 December 2026 · 2026-12-14</span></p>
         
-        <p class="item-sowhat">The gap between AI in production and data that is ready for it is the argument for judging a foundation-phase platform on governed coverage, not adoption. A UK regulated-sector platform PM now has a local, recent number to set beside the roadmap: the share of AI work running on data that someone has actually certified.</p>
+        <p class="item-sowhat">The design choice that matters is one write-authoritative home per dataset during the overlap. That is the rule that keeps lineage and quality checks honest while a platform runs two estates at once. A platform PM planning a phased move, or a consolidation onto one catalog, can copy it as an explicit roadmap gate: no dataset is readable in two places unless one of them is declared read-only.</p>
       </div>
     </li>
     <li>
       <span class="numeral">02</span>
       <div class="item-body">
-        <div class="item-title"><a href="https://thenewstack.io/anjan-kundavaram-fivetran-interview/" target="_blank" rel="noopener">Fivetran-dbt&#39;s product chief: a semantic layer halves agent costs</a></div>
-        <p class="item-line">In an interview recorded at AWS re:Invent, Anjan Kundavaram, chief product officer of the merged Fivetran and dbt Labs, describes a curated semantic layer as a dictionary that points agents to authoritative definitions and sources. He claims it can cut data-related LLM bills by half or more and recounts a Fortune 500 data executive whose serving-layer costs tripled after agents reached a handful of business units. MetricFlow is being extended for agent workloads. <span class="item-meta">The New Stack, 10 December 2026 · 2026-12-10</span></p>
+        <div class="item-title"><a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-semantic-views-composability-preview" target="_blank" rel="noopener">Snowflake semantic views can now import each other&#39;s metrics</a></div>
+        <p class="item-line">A preview released on 11 December adds an IMPORTS clause to CREATE SEMANTIC VIEW, so a new view can be built from another view&#39;s logical tables, relationships and metric definitions. Teams can bring in only chosen facts, dimensions or metrics, and choose whether the source view&#39;s AI instructions and verified queries carry over. A SEMANTIC_VIEW_IMPORTS view shows what depends on what. <span class="item-meta">Snowflake release notes, 11 December 2026 · 2026-12-11</span></p>
         
-        <p class="item-sowhat">The halving figure is a vendor&#39;s claim, not a measured result, but it reframes the semantic layer as a cost control as well as a consistency control. That gives a platform PM a FinOps argument for funding governed metric definitions before agent traffic grows, and a question to put to any vendor: measured on whose workload?</p>
+        <p class="item-sowhat">This moves &#39;define a metric once&#39; from a convention to something the platform enforces. Domain semantic models can reuse a central revenue or customer definition instead of copying it, and the dependency is visible when the definition changes. The question for any semantic-layer roadmap is who owns the shared base view, because every agent answer built on an import inherits its mistakes.</p>
+      </div>
+    </li>
+    <li>
+      <span class="numeral">03</span>
+      <div class="item-body">
+        <div class="item-title"><a href="https://www.unite.ai/aws-brings-sagemaker-ai-assets-and-lineage-to-glue-data-catalog/" target="_blank" rel="noopener">AWS catalogs SageMaker models and datasets beside the data</a></div>
+        <p class="item-line">From 10 December, SageMaker AI models, feature groups, evaluators and datasets can be registered in the AWS Glue Data Catalog. The feature is off by default. Once an administrator turns on Glue auto-discovery for an account and Region, SageMaker registers existing and new AI assets as they are created or changed, putting them in the same catalog as the tables they were built from. <span class="item-meta">Unite.AI, on AWS&#39;s 10 December 2026 announcement · 2026-12-10</span></p>
+        
+        <p class="item-sowhat">When models and training datasets sit in the same catalog as tables, &#39;which models used this column?&#39; becomes a lineage query instead of an investigation. That changes what an AI governance control can promise. A platform PM can put model-to-data lineage on the catalog roadmap as a configuration task on AWS, and use it as the benchmark when asking other catalogs the same question.</p>
       </div>
     </li></ol>
     
     <div class="learn">
-      <div class="learn-tag">video · dbt Summit 2026 on demand, lightning talk by Sonny Rivera (ThoughtSpot) · 2026-09</div>
-      <div class="learn-title"><a href="https://www.getdbt.com/dbt-summit/on-demand/what-ai-agents-get-wrong-and-how-semantics-fixes-it" target="_blank" rel="noopener">What AI agents get wrong, and how semantics fixes it</a></div>
-      <p class="learn-eli5">When you ask a person for &#39;revenue last quarter&#39;, they know which table to trust, which refunds to subtract and what the finance team means by a quarter. An AI agent writing SQL against raw tables knows none of that, so it picks a plausible table and a plausible formula and gives a confident answer that may not match the dashboard. A semantic layer writes those meanings down once: each metric, how it is calculated, and which data it comes from. Then the agent asks for &#39;revenue&#39; by name instead of rebuilding it, and its answer matches the dashboard because both read the same definition.</p>
-      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> This is the mechanism behind serving analytical and agentic consumers from one governed gold layer without the two drifting apart. The roadmap decision it informs is whether certified metric definitions sit in the platform, owned centrally and read by every BI tool and agent, or get rebuilt in each consuming tool. The second choice is how an agent&#39;s answer stops matching the dashboard.</p>
+      <div class="learn-tag">case study · Atlan customer story, September 2024 · 2024-09-24</div>
+      <div class="learn-title"><a href="https://atlan.com/customers/kiwi-atlan-data-products/" target="_blank" rel="noopener">Driving accessibility with governed data products: Kiwi.com</a></div>
+      <p class="learn-eli5">Kiwi.com, a travel booking company, had so much data that searching its catalog for &#39;Destination&#39; returned hundreds of thousands of results, so nobody could tell which table to trust. Instead of documenting everything, the team picked a small set of the most important datasets (58 of them) and treated each one as a product: a named owner, a clear description, quality checks and access rules. People then searched those products first, not the raw estate. Atlan reports that this cut the data engineering team&#39;s workload by 53%, because fewer people were asking engineers which data to use.</p>
+      <p class="learn-sowhat"><span class="learn-lede">For the roadmap</span> The roadmap lesson is about scope. A narrow, certified top tier delivers adoption sooner than catalog coverage does, and the measure that proves it is fewer support questions reaching the platform team, not the number of assets documented. The 53% is the vendor&#39;s figure, so a platform PM should baseline their own support load before making the same claim.</p>
     </div>
   </section>
     <div class="site-foot">
